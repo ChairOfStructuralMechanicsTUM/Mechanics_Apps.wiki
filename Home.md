@@ -128,6 +128,8 @@ This wiki is currently under construction.
 
 Table of Contents
 
+01. [Introduction](Introduction)
+
 01. [Installation Guide](Installation-Guide)
 
 01. [Development Guidelines](Development-Guidelines)
