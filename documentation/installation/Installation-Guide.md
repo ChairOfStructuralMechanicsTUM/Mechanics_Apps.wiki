@@ -26,6 +26,9 @@ In summary these three components are important to work on the Mechanics Apps:
 If you already have some preferred set-up, feel free to use it, as long as it matches the requirements. <br>
 For a detailed description on what and how to install everything needed for you to start developing the apps, please continue reading.
 
+---
+<br>
+
 # Windows
 
 ### Recommended Software
@@ -33,6 +36,7 @@ For a detailed description on what and how to install everything needed for you 
   - [Spyder](https://docs.spyder-ide.org/index.html)
   - [VS Code](https://code.visualstudio.com/)
 - [GitHub Desktop](https://desktop.github.com/)
+<!-- make a table out of it; pictures on top, names at the bottom, both linked -->
 
 <br><br>
 
@@ -86,7 +90,13 @@ Change the path of the location where you want to build the repository locally o
 
 Congratulations! You have now installed all important programms and packages to start coding. See [this page](Run-Apps) to learn how to locally run a Bokeh app. 
 
-<br><br>
+---
+<br>
 
 
 # Linux (Ubuntu)
+
+---
+<br>
+
+# Mac
