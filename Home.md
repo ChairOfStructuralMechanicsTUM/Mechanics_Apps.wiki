@@ -129,6 +129,9 @@ This wiki is currently under construction.
 Table of Contents
 
 01. [Installation Guide](Installation-Guide)
+    01. [Windows](Installation-Guide#windows)
+    01. [Linux](Installation-Guide#linux)
+    01. [Mac](Installation-Guide#mac)
 
 01. [Development Guidelines](Development-Guidelines)
     01. [Bokeh Structure](Bokeh-Structure)
