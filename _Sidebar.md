@@ -1,5 +1,8 @@
 ## Important Sections
 [Wiki Home](Home) <br>
-[Test Page](Test-Page) <br>
-[Another Page](Another-Page) <br>
-FAQ
+[Installation Guide](Installation-Guide) <br>
+[Development Guidelines](Development-Guidelines) <br>
+[Standard Elements](Standard-Elements) <br>
+[FAQ](FAQ) <br>
+[Further Reading](Further-Information) <br>
+
