@@ -1,1 +1,1 @@
-Add some important links here that should be available on every page. like [Wiki Home](https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/wiki/) [[Wiki Home|Home]]
+Add some important links here that should be available on every page. like [[Wiki Home|Home]] [[Installation Guide]] [[FAQ]] [[Further Links|Further-Information]]
