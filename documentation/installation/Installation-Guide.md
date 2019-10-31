@@ -23,27 +23,30 @@ In summary these three components are important to work on the Mechanics Apps:
         </tr>
     </tbody>
 </table>
-If you already have some preferred set-up, feel free to use it, as long as it matches the requirements.
+If you already have some preferred set-up, feel free to use it, as long as it matches the requirements. <br>
 For a detailed description on what and how to install everything needed for you to start developing the apps, please continue reading.
 
 ## Windows
 
 ### Recommended Software
-- Anaconda
-  - Spyder
-  - VS Code
-- GitHub Desktop
+- [Anaconda](https://www.anaconda.com/)
+  - [Spyder](https://docs.spyder-ide.org/index.html)
+  - [VS Code](https://code.visualstudio.com/)
+- [GitHub Desktop](https://desktop.github.com/)
 
+<br><br>
 
 #### step 1: download Anaconda
 You can download Anaconda from their [official page](https://www.anaconda.com/distribution/).
 Make sure that you choose the Python 2.7 version of Anaconda!
 
-Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed Windows version. 
-Windows 7: Start -> Computer (right click) -> Properties
+Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed Windows version. <br>
+Windows 7: Start -> Computer (right click) -> Properties <br>
 Windows 10: Start -> Settings -> System -> Info
 
-If you already have an installed Python 3 version of Anaconda, jump to (link). 
+If you already have an installed Python 3 version of Anaconda, jump to (link).
+
+<br><br>
 
 #### step 2: install the correct Bokeh version
 If you have successfully downloaded and installed Anaconda, open the Anaconda Navigator.
@@ -54,13 +57,19 @@ Since we need a previous version of Bokeh, right click on the box on the left ne
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
 If you get dependencies errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list and click on the read `Clear` button at the lower right.
 
+<br><br>
+
 #### step 3: install nodejs and tornado
 `nodejs` and `tornado` are packages for network applications which is crucial for using Bokeh. It can be installed the same way as described above, just search for their respective names instead of Bokeh.
+
+<br><br>
 
 #### step 4: install your favorite IDE
 Any IDE (<strong>i</strong>ntegrated <strong>d</strong>evelopement <strong>e</strong>nvironment) which can highlight Python code is ok.
 Our suggestion is to use either Spyder or VS Vode, which are both available to install and launch in Anaconda Navigators `Home` section.
 This way, you don't have to care about correct paths to your underlying Python version.
+
+<br><br>
 
 #### step 5: install GitHub Desktop
 Before installing GitHub Desktop, you need an account for GitHub. You can easily create one [here](https://github.com/join). Also make sure to have access to the [Mechanics Apps Repository](https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps). 
@@ -76,6 +85,8 @@ Change the path of the location where you want to build the repository locally o
 
 
 Congratulations! You have now installed all important programms and packages to start coding. See [this page](Run-Apps) to learn how to locally run a Bokeh app. 
+
+<br><br>
 
 
 ## Linux (Ubuntu)
