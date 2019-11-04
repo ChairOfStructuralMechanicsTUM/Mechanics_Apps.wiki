@@ -124,6 +124,7 @@ Welcome to the Mechanics Apps wiki!
 This wiki is currently under construction. 
 
 {% assign testvar="1.0.02.version" %}
+<script>var testv = "hello";</script>
 
 
 
@@ -152,5 +153,6 @@ like sliders, buttons, callbacks, figures... -->
 
 01. [Further Links](Further-Information)
 
-{{ testvar }}
 
+<p id="testpar"></p>
+<script>document.getElementById("demo").innerHTML = testv;</script>
