@@ -123,8 +123,9 @@ Welcome to the Mechanics Apps wiki!
 
 This wiki is currently under construction. 
 
-{% assign testvar="1.0.02.version" %}
-<script>var testv = "hello";</script>
+<!--#
+NOUN=test
+-->
 
 
 
@@ -154,5 +155,4 @@ like sliders, buttons, callbacks, figures... -->
 01. [Further Links](Further-Information)
 
 
-<p id="testpar"></p>
-<script>document.getElementById("demo").innerHTML = testv;</script>
+test {{ NOUN }} test
