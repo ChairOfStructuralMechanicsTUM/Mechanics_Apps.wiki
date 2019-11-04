@@ -3,8 +3,8 @@ Please conform to the following coding style. This way, everyone can understand,
 
 
 ## directory names
-use underscores `_` for blank spaces, e.g. Shock_Response_Spectra [[/images/tick.svg|height=50px|tick]]
-do not use `-` or CamelCase style, e.g. Shock-Response-Spectra or ShockResponseSpectra [[/images/wrong.svg|height=50px|wrong]]
+use underscores `_` for blank spaces, e.g. Shock_Response_Spectra [[/images/tick.svg|height=150px|tick]] <br>
+do not use `-` or CamelCase style, e.g. Shock-Response-Spectra or ShockResponseSpectra [[/images/wrong.svg|height=15px|wrong]]
 
 ---
 
