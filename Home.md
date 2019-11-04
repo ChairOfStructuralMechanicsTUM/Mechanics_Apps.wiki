@@ -123,6 +123,7 @@ Welcome to the Mechanics Apps wiki!
 
 This wiki is currently under construction. 
 
+{% assign testvar="1.0.02.version" %}
 
 
 
@@ -142,10 +143,14 @@ Table of Contents
     01. [LaTeX Support](LaTeX-Support)
     01. [Deprecated Functions](Deprecated-Functions)
 
+<!-- 01. most used bokeh objects in the apps
+like sliders, buttons, callbacks, figures... -->
+
 01. [Running Apps](Run-Apps)
 
 01. [FAQ](FAQ)
 
 01. [Further Links](Further-Information)
 
+{{testvar}}
 
