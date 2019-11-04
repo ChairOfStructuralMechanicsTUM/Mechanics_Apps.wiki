@@ -27,6 +27,8 @@ See dummy app for an example.
 ---
 
 ## import style
+Do not use start imports, i.e. `from ... import *`! It is hard to understand the origin of a function or variable if it is not imported explicitly. Better use `from ... import foo, bar`.
+
 Please use the following structure when importing files:
 
 ```python
@@ -52,7 +54,7 @@ sys.path.insert(0,parentdir)
 from latex_support import LatexDiv, LatexSlider
 ```
 
-If you don't need imports from a specific categroy, leave the headline and an emtpy line:
+If you don't need imports from a specific categroy, leave the headline and an empty line:
 
 ```python
 # general imports
@@ -78,6 +80,8 @@ Usually you do not need the `global` keyword at all. Rather rely on the standard
 You can find examples (here) if you are not yet familiar with this concept. <br>
 If you need the data to be displayed in plots, use Bokehs `ColumnDataSource` object instead of lists or dictionaries.
 
+[add short example]
+
 In case there is really no way to avoid variables marked with the global keyword (if you think there isn't, please contanct (...) before finalizing the app), 
 use the following naming convention: `gl[APPNAME][VARNAME]` <br>
 So to define the velocity in the Collision app for example, use `glCollisionVelocity`. 
@@ -94,3 +98,10 @@ it is advisable to put app related additions in front of the actual name.
 Name classes and corresponding files by the app name. For example in Mechanic_Apps/SDOF use the name `SDOF_Spring` for the spring class to avoid strange behaviour by unwanted imports. <br>
 For larger app names, you can also choose abbreviations. Like `S3S_...` for names in the  App "Seismic threeDof structure". 
 
+
+---
+
+
+## general remarks
+- Try to avoid very long and complex functions. It might be helpful to subdivide a function into several functions that partially solve a certain task.
+- Try to avoid very long scripts. It is usually not a good idea to have more than **500 lines** of code in one script, no one can understand this.
