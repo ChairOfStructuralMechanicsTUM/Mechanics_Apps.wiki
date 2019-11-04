@@ -33,5 +33,3 @@
   - press Clone
 
 -->
-
- {{ testvar }}

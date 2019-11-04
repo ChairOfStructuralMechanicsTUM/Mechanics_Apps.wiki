@@ -84,7 +84,7 @@ You can download GitHub Desktop from their [official page](https://desktop.githu
 After the successful installation, you can sign in with your GitHub credentials (Username and Password). 
 You also might have to grant access in your [GitHub settings](https://github.com/settings/applications), tab `Authorized OAuth Apps`.
 
-Finally, you can now click on `File` in the GitHub Destkop application, `Clone repository ...`, select the tab `URL` in the new opened window and copy the link to the Mechanics Apps repository: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps
+Finally, you can now click on `File` in the GitHub Destkop application, `Clone repository ...`, select the tab `URL` in the new opened window and copy the link to the Mechanics Apps repository: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps <br>
 Change the path of the location where you want to build the repository locally on your computer. Usually you can keep the default path which is `C:\Users\UserName\Documents\GitHub`.
 
 
