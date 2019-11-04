@@ -1,5 +1,8 @@
 # Introduction
-This guide will in detail describe how to set up all required programms to run Bokeh and being able to start programming apps.
+This guide will in detail describe how to set up all required programms to run Bokeh and being able to start programming apps. <br>
+[Windows](#windows)
+[Linux](#linux)
+[Mac](#mac)
 
 ## General Information
 Currently we use `Bokeh version 1.0.2` and `Python 2.7`.
@@ -28,6 +31,8 @@ For a detailed description on what and how to install everything needed for you 
 
 ---
 <br>
+
+<a name="windows"></a>
 
 # Windows
 
@@ -93,10 +98,13 @@ Congratulations! You have now installed all important programms and packages to 
 ---
 <br>
 
+<a name="linux"></a>
 
 # Linux (Ubuntu)
 
 ---
 <br>
+
+<a name="mac"></a>
 
 # Mac
