@@ -18,7 +18,8 @@ The general workflow from after the successful installation to publishing a new 
 01. If your app is completed **ask your supervisor** whether there are any additional improvements to be done or if the app is ready for publication.
 
 01. After finalizing your app, please **merge the master branch into your branch** such that all updates made meanwhile on master are also present in your branch. This avoids possible merge conflicts. On GitHub Desktop go to the `Current Branch` tab, click on `Choose a branch to merge into your_branch`, select the master branch and `Merge master into your_branch`.  <br>
-[[/images/github_desktop_merge_master.png|height=250px]]
+<!-- [[/images/github_desktop_merge_master.png|height=250px]] -->
+[![](/images/github_desktop_merge_master.png)](/images/github_desktop_merge_master.png)
 
 01. Create a **pull request** and select reviewers (your supervisors and Francesca) if your app can be published. On GitHub Desktop click on `Create Pull Request` or use the shortcut `Ctrl+R`. On Github itself you can create a new pull request right next to the branch selection. <br>
 [[/images/github_pr.png]]
