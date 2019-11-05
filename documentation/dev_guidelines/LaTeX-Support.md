@@ -5,7 +5,7 @@ In order to use decent looking mathematical formulas inside the apps, it is vita
 ---
 
 
-We can display inline and block equations in the html descriptions files. For inline math mode use `$ ... $` or `\( ... \)`, for block/display mode use `$$ ... $$` or `\[ ... \]`. 
+We can display inline and block equations in the **html descriptions** files. For inline math mode use `$ ... $` or `\( ... \)`, for block/display mode use `$$ ... $$` or `\[ ... \]`. 
 
 ```html
 <p>
@@ -22,7 +22,7 @@ We can display inline and block equations in the html descriptions files. For in
 
 <br>
 
-It is also possible to use LaTeX labels inside plots. Since the backslash is used as an escape character in strings, we need a double backslash in the code:
+It is also possible to use **LaTeX labels** inside plots. Since the backslash is used as an escape character in strings, we need a double backslash in the code:
 
 ```python
 Figure2Moving_Label_source.data = dict(x=...,
@@ -31,11 +31,11 @@ Figure2Moving_Label_source.data = dict(x=...,
 figure2_labels2 = LatexLabelSet(x='x', y='y', text='names', source=Figure2Moving_Label_source, text_color = 'black', level='glyph', x_offset=3, y_offset=3)
 ```
 
-[[/images/latex_example_label.png|height=250px]]
+[[/images/latex_example_label.png|height=300px]]
 
 <br>
 
-Also legends can have LaTeX elements:
+Also **legends** can have LaTeX elements:
 
 ```python
 legend1 = LatexLegend(items=[
@@ -45,11 +45,11 @@ legend1 = LatexLegend(items=[
 figure1.add_layout(legend1)
 ```
 
-[[/images/latex_example_legend.png|height=250px]]
+[[/images/latex_example_legend.png|height=300px]]
 
 <br>
 
-Another feature is LaTeX for sliders:
+Another feature is LaTeX for **sliders**:
 
 ```python
 Normal_X_slider= LatexSlider(title="\\sigma_x=",value_unit='\\frac{\\mathrm{N}}{\\mathrm{mm}^2}',value= 0,start = -10, end = 10, step = 0.5
@@ -59,7 +59,7 @@ Normal_X_slider= LatexSlider(title="\\sigma_x=",value_unit='\\frac{\\mathrm{N}}{
 
 ---
 
-The KaTeX package and supported functions can be found in the folder Mechanics_Apps/shared/latex_support.py. <br>
+The KaTeX package and supported functions can be found in the file `Mechanics_Apps/shared/latex_support.py`. <br>
 Currently this package does **not** work for Bokeh versions `1.1.0` or higher. 
 
 

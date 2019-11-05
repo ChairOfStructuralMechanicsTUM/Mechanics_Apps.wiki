@@ -23,3 +23,8 @@ with label / without label
 # Supports
 svg picture 
 
+
+
+<br><br><br>
+
+[Next page (LaTeX Support)](LaTeX-Support)

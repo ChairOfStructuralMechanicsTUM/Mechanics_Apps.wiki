@@ -137,7 +137,7 @@ print(test_string_upper) # the new string is upper case # output: HELLO
 ```
 
 If one needs to change immutable objects (like int, float, string, ...), you actually have to create new objects, like in the example above using the new variable `test_string_upper`. <br>
-However, to make immutable objects accessible on global scope, you can put them into mutable objects like list or dictionaries. See the example below:
+However, to make immutable objects accessible on global scope, you can put them into mutable objects like lists or dictionaries. See the example below:
 
 ```python
 test_int = 42
@@ -163,7 +163,7 @@ print(test_int)
 print(glob_var_list)
 print(glob_var_dict)
 ```
-In `foo1` the variable `test_int` is not declared. It only has local scope in the functions, since it is immutable. <br>
+In `foo1` the variable `test_int` is not declared. It only has local scope inside the function, since it is immutable. <br>
 In `foo2` one can extend the local to global scope, **BUT**:  we want to avoid the global keyword! <br>
 __**Solution:**__ Put `test_int` into a list or dictionary, and keep altering the content of this list/dict. <br>
 This also works with `ColumnDataSource` ojects from bokeh, since the data lies inside a dictionary: 
@@ -176,14 +176,14 @@ plot.circle(x='x', y='y', source=cds)
 ```
 
 
-You can find more examples [here](http://christophe.vandeplas.com/2011/06/python-global-variables.html) and [here](https://stackoverflow.com/questions/8056130/immutable-vs-mutable-types) if you are not yet familiar with this concept. Also please try to understand the examples above and code own examples to get a better understanding. For links to further information about Python have a look at this page <br>
+You can find more examples [here](http://christophe.vandeplas.com/2011/06/python-global-variables.html) and [here](https://stackoverflow.com/questions/8056130/immutable-vs-mutable-types) if you are not yet familiar with this concept. Also please try to understand the examples above and code own examples to get a better understanding. For links to further information about Python have a look at [this page](Further-Information). <br>
 
 
-<span style="font-size:1em;">
+<sub>
 In case there is really no way to avoid variables marked with the global keyword (if you think there isn't, please contanct your supervisor before finalizing the app), 
 use the following naming convention: `gl[APPNAME][VARNAME]` <br>
 So to define the velocity in the Collision app for example, use `glCollisionVelocity`.
-</span>
+</sub>
 
 ---
 
@@ -196,7 +196,7 @@ it is advisable to put app related additions in front of the actual name.
 Name classes and corresponding files by the app name. For example in Mechanic_Apps/SDOF use the name `SDOF_Spring` for the spring class to avoid strange behaviour by unwanted imports. <br>
 For larger app names, you can also choose abbreviations, like `S3S_...` for names in the  App "Seismic threeDof structure". 
 
-Also note that in the [above example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_`. 
+Also note that in the [above example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_` in the internal imports. 
 
 
 ---
