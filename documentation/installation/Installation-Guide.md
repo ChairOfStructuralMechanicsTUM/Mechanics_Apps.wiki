@@ -66,7 +66,7 @@ In case it does not show up in the list below, you might have to switch to `Not 
 
 Since we need a previous version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` an choose the version `1.0.2`.
 
-[[/images/install_anaconda_bokeh_version102.png|height=250px]]
+[[/images/install_anaconda_bokeh_version102.png|height=300px]]
 
 
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
@@ -103,7 +103,7 @@ You also might have to grant access in your [GitHub settings](https://github.com
 Finally, you can now click on `File` in the GitHub Destkop application, `Clone repository ...` (or use the shortcut `Ctrl+Shift+O`), select the tab `URL` in the new opened window and copy the link to the Mechanics Apps repository: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps <br>
 Change the path of the location where you want to build the repository locally on your computer. Usually you can keep the default path which is `C:\Users\UserName\Documents\GitHub`.
 
-[[/images/github_desktop_clone_rep.png|height=250px]]
+[[/images/github_desktop_clone_rep.png]]
 
 
 
