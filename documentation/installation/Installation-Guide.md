@@ -1,7 +1,7 @@
 # Introduction
 This guide will in detail describe how to set up all required programms to run Bokeh and being able to start programming apps. <br>
-[Windows](#windows)
-[Linux](#linux)
+[Windows](#windows) <br>
+[Linux](#linux) <br>
 [Mac](#mac)
 
 ## General Information
@@ -50,8 +50,8 @@ You can download Anaconda from their [official page](https://www.anaconda.com/di
 Make sure that you choose the Python 2.7 version of Anaconda!
 
 Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed Windows version. <br>
-Windows 7: Start -> Computer (right click) -> Properties <br>
-Windows 10: Start -> Settings -> System -> Info
+*Windows 7:*  Start -> Computer (right click) -> Properties <br>
+*Windows 10:* Start -> Settings -> System -> Info
 
 If you already have an installed Python 3 version of Anaconda, jump to (link).
 
@@ -62,9 +62,15 @@ If you have successfully downloaded and installed Anaconda, open the Anaconda Na
 Go to the tab `Environments` on the left. Now search for Bokeh in the search field `Search Packages` on the top center.
 In case it does not show up in the list below, you might have to switch to `Not installed` or `All` in the drop-down menu.
 
+[[/images/install_anaconda_bokeh.png]]
+
 Since we need a previous version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` an choose the version `1.0.2`.
+
+[[/images/install_anaconda_bokeh_version102.png|height=250px]]
+
+
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
-If you get dependencies errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list and click on the read `Clear` button at the lower right.
+If you get dependency errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list, click on the box to the left and choose `Mark for removal`. The click on the green `Apply` again. To abort, click the red `Clear` button at the lower right.
 
 <br><br>
 
@@ -77,6 +83,9 @@ If you get dependencies errors which cannot be resolved, you might have to remov
 Any IDE (<strong>i</strong>ntegrated <strong>d</strong>evelopement <strong>e</strong>nvironment) which can highlight Python code is ok.
 Our suggestion is to use either Spyder or VS Vode, which are both available to install and launch in Anaconda Navigators `Home` section.
 This way, you don't have to care about correct paths to your underlying Python version.
+
+[[/images/install_anaconda_launch_ide.png|height=250px]]
+
 
 <br><br>
 
@@ -91,8 +100,11 @@ You can download GitHub Desktop from their [official page](https://desktop.githu
 After the successful installation, you can sign in with your GitHub credentials (Username and Password). 
 You also might have to grant access in your [GitHub settings](https://github.com/settings/applications), tab `Authorized OAuth Apps`.
 
-Finally, you can now click on `File` in the GitHub Destkop application, `Clone repository ...`, select the tab `URL` in the new opened window and copy the link to the Mechanics Apps repository: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps <br>
+Finally, you can now click on `File` in the GitHub Destkop application, `Clone repository ...` (or use the shortcut `Ctrl+Shift+O`), select the tab `URL` in the new opened window and copy the link to the Mechanics Apps repository: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps <br>
 Change the path of the location where you want to build the repository locally on your computer. Usually you can keep the default path which is `C:\Users\UserName\Documents\GitHub`.
+
+[[/images/github_desktop_clone_rep.png|height=250px]]
+
 
 
 Congratulations! You have now installed all important programms and packages to start coding. See [this page](Run-Apps) to learn how to locally run a Bokeh app. 
