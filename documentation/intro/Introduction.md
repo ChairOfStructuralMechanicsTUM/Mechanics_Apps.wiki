@@ -3,9 +3,9 @@ The goal of this project is the visualization of mechanics examples for the lect
 
 With the help of animations, adjusting variables and compare their influences on the systems of interest, students are expected to faster grasp the theoretical principles and their connections.
 
-[[/images/intro_sdof.png|height=250px]] | [[/images/intro_rollig.png|height=250px]]
--- | --
-[[/images/intro_buckling.png|height=250px]] | [[/images/intro_diffr.png|height=250px]]
+[[/images/intro_sdof.png|height=250px]]  [[/images/intro_rolling.png|height=250px]]
+
+[[/images/intro_buckling.png|height=250px]]  [[/images/intro_diffr.png|height=250px]]
 
 # Why Bokeh?
 Bokeh is a fast growing **open source** package for Python, which provides an easy interface for highly interactive visualizations. <br>
@@ -15,3 +15,8 @@ For more information about Bokeh visit <https://bokeh.org/>.
 
 # Contact / other
 fill
+
+
+<br><br><br>
+
+[Go to Installation Guide](Installation-Guide)
