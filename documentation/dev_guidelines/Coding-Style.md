@@ -8,6 +8,8 @@ Please conform to the following coding style. This way, everyone can understand,
 
 ---
 
+<a name="mainfilestructure"></a>
+
 ## main file structure
 - short app description
 - import structure
@@ -17,6 +19,46 @@ Please conform to the following coding style. This way, everyone can understand,
   - code
   - curdoc().title ...
 
+
+```python
+
+"""
+App Name - does this and that
+
+"""
+# general imports
+import numpy as np
+
+# bokeh imports
+from bokeh.io import curdoc
+
+# internal imports
+from AN_helper import AN_mass
+
+# latex integration
+[...]
+from latex_support import LatexDiv
+
+#---------------------------------------------------------------------#
+
+### your awesome code with detailed comments ###
+
+#---------------------------------------------------------------------#
+
+# add app description text
+description_filename = join(dirname(__file__), "description.html")
+description = LatexDiv(text=open(description_filename).read(), render_as_text=False, width=1200)
+
+# send to window
+curdoc().add_root(column(description))
+curdoc().title = split(dirname(__file__))[-1].replace('_',' ').replace('-',' ')  # get path of parent directory and only use the name of the Parent Directory for the tab name. Replace underscores '_' and minuses '-' with blanks ' '
+```
+
+This code snippet shows the basic structure of every `main.py`. <br>
+
+
+
+# TODO: 
 provide a template for this
 maybe even a template folder including static/images, etc.
 
@@ -27,7 +69,7 @@ See dummy app for an example.
 ---
 
 ## import style
-Do not use start imports, i.e. `from ... import *`! It is hard to understand the origin of a function or variable if it is not imported explicitly. Better use `from ... import foo, bar`.
+Do not use star imports, i.e. `from ... import *`! It is hard to understand the origin of a function or variable if it is not imported explicitly. Better use `from ... import foo, bar`.
 
 Please use the following structure when importing files:
 
@@ -62,9 +104,7 @@ import numpy as np
 
 # bokeh imports
 from bokeh.io import curdoc
-from bokeh.plotting import figure
 from bokeh.layouts import column, row
-from bokeh.models import ColumnDataSource, Slider
 
 # internal imports
 
@@ -75,17 +115,75 @@ from bokeh.models import ColumnDataSource, Slider
 ---
 
 ## global variables
-Try to avoid global variables! Otherwise the app might behave strangely. <br>
-Usually you do not need the `global` keyword at all. Rather rely on the standard (file global) scope of Pythons list and dictionary. 
-You can find examples (here) if you are not yet familiar with this concept. <br>
-If you need the data to be displayed in plots, use Bokehs `ColumnDataSource` object instead of lists or dictionaries.
+Try to **avoid global variables**! Otherwise the app might behave strangely. <br>
+Usually you do not need the `global` keyword at all. Rather rely on the standard (file global) scope of Pythons list and dictionary (so called `mutable` objects).
 
-[add short example]
+```python
+# there are mutable objects
+test_list = [7,3,5,2]
 
-In case there is really no way to avoid variables marked with the global keyword (if you think there isn't, please contanct (...) before finalizing the app), 
+# and immutable objects
+test_string = "hello"
+
+test_list.sort() # sort list
+test_string.upper() # change letters to upper case
+
+print(test_list) # list is sorted  # ouput: [2, 3, 5, 7]
+print(test_string) # string has not changed # output: hello
+
+test_string_upper = test_string.upper()
+
+print(test_string_upper) # the new string is upper case # output: HELLO
+```
+
+If one needs to change immutable objects (like int, float, string, ...), you actually have to create new objects, like in the example above using the new variable `test_string_upper`. <br>
+However, to make immutable objects accessible on global scope, you can put them into mutable objects like list or dictionaries. See the example below:
+
+```python
+test_int = 42
+glob_var_list = [test_int]
+glob_var_dict = dict(x=test_int)
+
+def foo1():
+    test_int += 2 
+
+def foo2():
+    global test_int
+    test_int += 2
+
+def foo3():
+    glob_var_list[0] += 2
+    glob_var_dict['x'] += 2
+
+#foo1() # does not work, test_int not referenced
+#foo2() # works, but uses global keyword - we don't want this here
+foo3()
+
+print(test_int)
+print(glob_var_list)
+print(glob_var_dict)
+```
+In `foo1` the variable `test_int` is not declared. It only has local scope in the functions, since it is immutable. <br>
+In `foo2` one can extend the local to global scope, **BUT**:  we want to avoid the global keyword! <br>
+__**Solution:**__ Put `test_int` into a list or dictionary, and keep altering the content of this list/dict. <br>
+This also works with `ColumnDataSource` ojects from bokeh, since the data lies inside a dictionary: 
+```python
+cds = ColumnDataSource(data = dict(x=[test_int], y=[test_int])
+```
+However, such a `ColumnDataSource` is like an overkill for this. Only use it, if you need the data as source for plots:
+```python
+plot.circle(x='x', y='y', source=cds)
+```
+
+
+You can find more examples [here](http://christophe.vandeplas.com/2011/06/python-global-variables.html) and [here](https://stackoverflow.com/questions/8056130/immutable-vs-mutable-types) if you are not yet familiar with this concept. Also please try to understand the examples above and code own examples to get a better understanding. For links to further information about Python have a look at this page <br>
+
+
+<span style="font-size:1em;">
+In case there is really no way to avoid variables marked with the global keyword (if you think there isn't, please contanct your supervisor before finalizing the app), 
 use the following naming convention: `gl[APPNAME][VARNAME]` <br>
-So to define the velocity in the Collision app for example, use `glCollisionVelocity`. 
-
+So to define the velocity in the Collision app for example, use `glCollisionVelocity`.
+</span>
 
 ---
 
@@ -96,7 +194,9 @@ Some file or class names will repeat over several apps. To minimize the possibil
 it is advisable to put app related additions in front of the actual name.
 
 Name classes and corresponding files by the app name. For example in Mechanic_Apps/SDOF use the name `SDOF_Spring` for the spring class to avoid strange behaviour by unwanted imports. <br>
-For larger app names, you can also choose abbreviations. Like `S3S_...` for names in the  App "Seismic threeDof structure". 
+For larger app names, you can also choose abbreviations, like `S3S_...` for names in the  App "Seismic threeDof structure". 
+
+Also note that in the [above example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_`. 
 
 
 ---
@@ -105,3 +205,8 @@ For larger app names, you can also choose abbreviations. Like `S3S_...` for name
 ## general remarks
 - Try to avoid very long and complex functions. It might be helpful to subdivide a function into several functions that partially solve a certain task.
 - Try to avoid very long scripts. It is usually not a good idea to have more than **500 lines** of code in one script, no one can understand this.
+
+
+<br><br><br>
+
+[Next page (Standard Elements)](Standard-Elements)

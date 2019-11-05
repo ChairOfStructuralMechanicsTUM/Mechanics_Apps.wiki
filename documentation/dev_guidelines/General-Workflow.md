@@ -11,7 +11,7 @@ The general workflow from after the successful installation to publishing a new 
 01. Use the **same** name for the directory and the title of the app. The title of the app shall explain the mechanical content - not the method of visualization. (e.g. use "conservation of momentum" instead of "boat with three swimmers"). Due to the standard `curdoc().title = split(dirname(__file__))[-1].replace('_',' ').replace('-',' ')` at the end of every `main.py` file, the title displayed in the tab on top of the browser is set automatically. The title of the app displayed in the window itself can be more detailed but of course should be as **concise** as possible. <br>
 [[/images/app_title_buckling.png|height=100px]]
 
-01. For the description file, formulas can be added using the typical **LaTeX notation**, enclosed in double `$$` or `\[  \]`  for display mode and single `$` or `\(  \) ` for inline mode. Due to the [KaTeX](https://github.com/KaTeX/KaTeX) package, description files with LaTeX commands included in the main can be rendered correctly.
+01. For the description file, formulas can be added using the typical **LaTeX notation**, enclosed in double `$$` or `\[  \]`  for display mode and single `$` or `\(  \) ` for inline mode. Due to the [KaTeX](https://github.com/KaTeX/KaTeX) package, description files with LaTeX commands included in the main can be rendered correctly. For more information see the page about [LaTeX Support](LaTeX-Support). 
 
 01. Apps that are not executable using `bokeh serve --show app_directory` should **not** be pushed to master. Also make sure that after refreshing the page, the app should load correctly again. See [this FAQ](FAQ#doesnotshowafterrefreshing)
 
@@ -22,3 +22,8 @@ The general workflow from after the successful installation to publishing a new 
 
 01. Create a **pull request** and select reviewers (your supervisors and Francesca) if your app can be published. On GitHub Desktop click on `Create Pull Request` or use the shortcut `Ctrl+R`. On Github itself you can create a new pull request right next to the branch selection. <br>
 [[/images/github_pr.png]]
+
+
+<br><br><br>
+
+[Next page (Bokeh Structure)](Bokeh-Structure)

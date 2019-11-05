@@ -2,6 +2,8 @@
 
 <strong>Python tutorial</strong>: https://docs.python.org/2.7/tutorial/
 
+<strong>Python Data Model</strong>: https://docs.python.org/2/reference/datamodel.html
+
 <strong>Last 2.7 release</strong>: https://www.python.org/dev/peps/pep-0373/
 
 ## Bokeh 

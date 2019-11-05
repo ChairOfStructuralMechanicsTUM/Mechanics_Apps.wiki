@@ -2,7 +2,7 @@
 
 These are the development guidelines for programming new and updating existing apps in [our repository](https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps).
 
-Make sure to stay as close to these guidelines as possible. Of course they are no fully binding rules, i.e. if you should code only at maximum 500 lines of code in one file, it does not matter if you reach 520 lines. However, exceeding this limit considerably should be avoided. This also counts for every other rule explained on the following pages.
+Make sure to **stay as close to these guidelines as possible**. Of course they are no fully binding rules, i.e. if you should code only at maximum 500 lines of code in one file, it does not matter if you reach 520 lines. However, exceeding this limit considerably should be avoided. This also counts for every other rule explained on the following pages.
 
 At first, the [general workflow](General-Workflow) is presented. <br>
 Then, the underlying [Bokeh structure](Bokeh-Structure) is investigated to see how you **MUST** structure your files in order that Bokeh can run an app properly. <br>
