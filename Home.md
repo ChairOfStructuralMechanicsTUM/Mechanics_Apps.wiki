@@ -136,6 +136,7 @@ Table of Contents
     01. [Mac](Installation-Guide#mac)
 
 01. [Development Guidelines](Development-Guidelines)
+    01. [General Workflow](General-Workflow)
     01. [Bokeh Structure](Bokeh-Structure)
     01. [Coding Style](Coding-Style)
     01. [Standard Elements](Standard-Elements)

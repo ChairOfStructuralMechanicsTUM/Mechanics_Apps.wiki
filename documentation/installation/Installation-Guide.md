@@ -80,6 +80,8 @@ This way, you don't have to care about correct paths to your underlying Python v
 
 <br><br>
 
+<a name="installgithubdesktop"></a>
+
 > #### step 5: install GitHub Desktop
 Before installing GitHub Desktop, you need an account for GitHub. You can easily create one [here](https://github.com/join). Also make sure to have access to the [Mechanics Apps Repository](https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps). 
 
