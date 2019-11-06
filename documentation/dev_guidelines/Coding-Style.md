@@ -16,8 +16,8 @@ Please conform to the following coding style. This way, everyone can understand,
   - general imports (e.g. numpy)
   - bokeh imports
   - internal imports
-  - code
-  - curdoc().title ...
+- code
+- curdoc().add_root and curdoc().title ...
 
 
 ```python

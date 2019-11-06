@@ -22,7 +22,7 @@ We can display inline and block equations in the **html descriptions** files. Fo
 
 <br>
 
-It is also possible to use **LaTeX labels** inside plots. Since the backslash is used as an escape character in strings, we need a double backslash in the code:
+It is also possible to use **LaTeX labels** inside plots. Since the backslash `\` is used as an escape character in strings, we need a double backslash `\\` in the code:
 
 ```python
 Figure2Moving_Label_source.data = dict(x=...,

@@ -70,7 +70,7 @@ Since we need a previous version of Bokeh, right click on the box on the left ne
 
 
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
-If you get dependency errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list, click on the box to the left and choose `Mark for removal`. The click on the green `Apply` again. To abort, click the red `Clear` button at the lower right.
+If you get dependency errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list, click on the box to the left and choose `Mark for removal`. Then click on the green `Apply` again. To abort, click the red `Clear` button at the lower right.
 
 <br><br>
 
@@ -82,7 +82,7 @@ If you get dependency errors which cannot be resolved, you might have to remove 
 > #### step 4: install your favorite IDE
 Any IDE (<strong>i</strong>ntegrated <strong>d</strong>evelopement <strong>e</strong>nvironment) which can highlight Python code is ok.
 Our suggestion is to use either Spyder or VS Vode, which are both available to install and launch in Anaconda Navigators `Home` section.
-This way, you don't have to care about correct paths to your underlying Python version.
+This way, you don't have to care about setting correct paths to your underlying Python version.
 
 [[/images/install_anaconda_launch_ide.png|height=250px]]
 
@@ -94,7 +94,7 @@ This way, you don't have to care about correct paths to your underlying Python v
 > #### step 5: install GitHub Desktop
 Before installing GitHub Desktop, you need an account for GitHub. You can easily create one [here](https://github.com/join). Also make sure to have access to the [Mechanics Apps Repository](https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps). 
 
-You can download GitHub Desktop from their [official page](https://desktop.github.com/). GitHub also offers a short [installation guide](https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop) for this programm.
+You can download GitHub Desktop from their [official page](https://desktop.github.com/). GitHub also offers a short [installation guide](https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop) for this program.
 
 
 After the successful installation, you can sign in with your GitHub credentials (Username and Password). 
@@ -122,3 +122,8 @@ Congratulations! You have now installed all important programms and packages to 
 <a name="mac"></a>
 
 # Mac
+
+
+<br><br><br>
+
+[Next page (Development Guidelines)](Development-Guidelines)

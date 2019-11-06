@@ -13,7 +13,7 @@ The general workflow from after the successful installation to publishing a new 
 
 01. For the description file, formulas can be added using the typical **LaTeX notation**, enclosed in double `$$` or `\[  \]`  for display mode and single `$` or `\(  \) ` for inline mode. Due to the [KaTeX](https://github.com/KaTeX/KaTeX) package, description files with LaTeX commands included in the main can be rendered correctly. For more information see the page about [LaTeX Support](LaTeX-Support). 
 
-01. Apps that are not executable using `bokeh serve --show app_directory` should **not** be pushed to master. Also make sure that after refreshing the page, the app should load correctly again. See [this FAQ](FAQ#doesnotshowafterrefreshing)
+01. Apps that are not executable using `bokeh serve --show app_directory` should **not** be pushed to master. Also make sure that after refreshing the page, the app should load correctly again. See [this FAQ](FAQ#doesnotshowafterrefreshing).
 
 01. If your app is completed **ask your supervisor** whether there are any additional improvements to be done or if the app is ready for publication.
 
