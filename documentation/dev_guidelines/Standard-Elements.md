@@ -2,6 +2,21 @@ List of standard elements used in the Bokeh Apps
 link to code
 -> maybe put them in new folder
 
+
+- Mechanical elements
+    - SDOF
+        - 2D coords
+        - mass
+        - spring
+        - dashpot
+    - Supports
+    - Vectors
+- Bokeh elements
+    - slider
+    - buttons
+    - play/pause buttons
+    - figure
+
 # SDOF structure
 
 its single elements can also be used seperately
