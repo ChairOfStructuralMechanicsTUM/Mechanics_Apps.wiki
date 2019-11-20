@@ -1,6 +1,14 @@
 Please conform to the following coding style. This way, everyone can understand, fix and update code of different apps quickly. <br>
 
+## Overview
+- [naming conventions](#namingconvenctions)
+- [main file structure](#main-file-structure)
+- [import style](#import-style)
+- [global variables](#global-variables)
+- [plots](#plots)
 
+
+<a name="namingconvenctions"></a>
 
 ## directory names
 [[/images/tick.svg|height=15px|tick]] use underscores `_` for blank spaces, e.g. Shock_Response_Spectra <br>
@@ -9,6 +17,15 @@ Please conform to the following coding style. This way, everyone can understand,
 ## branch names
 When creating a new branch, name it after the app you are working on and your initials: `Appname_Initials`. So for example if you update the app `Collision` and your name is `Tony Stark`, name your branch `Collision_TS`. <br>
 Sometimes you might have to change several apps. Then instead of the app name use another meaningful and short (!) description of your task.
+
+## class names
+Some file or class names will repeat over several apps. To minimize the possibility of name conflicts when different apps run on the same server,
+it is advisable to put app related additions in front of the actual name.
+
+Name classes and corresponding files by the app name. For example in Mechanic_Apps/SDOF use the name `SDOF_Spring` for the spring class to avoid strange behaviour by unwanted imports. <br>
+For larger app names, you can also choose abbreviations, like `S3S_...` for names in the  App "Seismic threeDof structure". 
+
+For instance note that in the [later example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_` in the internal imports. 
 
 ---
 
@@ -116,6 +133,18 @@ from bokeh.layouts import column, row
 
 ```
 
+In case of many imports from another file, it is a good advice to use parentheses and sort the imports over mutliple lines based on their use:
+
+```python
+from AN_helper import (
+        figure_list, fig_values,
+        XLines, YLines,
+        alpha, alpha_max,
+        maxD, maxR,
+        TX0, TY0
+        )
+```
+
 ---
 
 ## global variables
@@ -191,20 +220,27 @@ So to define the velocity in the Collision app for example, use `glCollisionVelo
 
 ---
 
-<a name="namingconvenctions"></a>
+## plots
 
-## naming conventions
-Some file or class names will repeat over several apps. To minimize the possibility of name conflicts when different apps run on the same server,
-it is advisable to put app related additions in front of the actual name.
+**TODO:** explain most important tools and link to the rest
+- pan
+- yzoom
+- hover
+- reset
+Maybe put this in standard elements. Also describe how to link figures (like in Sampling) <br>
 
-Name classes and corresponding files by the app name. For example in Mechanic_Apps/SDOF use the name `SDOF_Spring` for the spring class to avoid strange behaviour by unwanted imports. <br>
-For larger app names, you can also choose abbreviations, like `S3S_...` for names in the  App "Seismic threeDof structure". 
-
-Also note that in the [above example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_` in the internal imports. 
-
+For all plots/figures it holds that you should use as few tools as possible. Only provide tools that are really beneficial when it comes to analyze the output. <br>
+Every plot (to be clarified) should have the svg-tool in order to download the figure in svg format. Also we conventionally do not show the Bokeh logo above the toolbar. This is achieved by `fig.toolbar.logo = None`, where `fig` is the figure object. Alternatively, if you don't need any tools at all, one can also hide the logo directly when building the figure as in `fig = figure(title="my figure", toolbar_location=None)` **TODO:** check again in new Bokeh version
 
 ---
 
+## colors
+Use the [official TUM colors](https://portal.mytum.de/corporatedesign/index_html/stylesweb/index_farben) if possible. <br>
+Blue and black for basic plots/lines. <br>
+Green and orange if more objects/lines are visible in the plot. <br>
+Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes which can be found on the linked page. You have to login with your TUM mail and password to gain access.
+
+---
 
 ## general remarks
 - Try to avoid very long and complex functions. It might be helpful to subdivide a function into several functions that partially solve a certain task.
