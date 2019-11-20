@@ -6,6 +6,10 @@ Please conform to the following coding style. This way, everyone can understand,
 [[/images/tick.svg|height=15px|tick]] use underscores `_` for blank spaces, e.g. Shock_Response_Spectra <br>
 [[/images/wrong.svg|height=15px|wrong]] do not use `-` or CamelCase style, e.g. Shock-Response-Spectra or ShockResponseSpectra
 
+## branch names
+When creating a new branch, name it after the app you are working on and your initials: `Appname_Initials`. So for example if you update the app `Collision` and your name is `Tony Stark`, name your branch `Collision_TS`. <br>
+Sometimes you might have to change several apps. Then instead of the app name use another meaningful and short (!) description of your task.
+
 ---
 
 <a name="mainfilestructure"></a>
