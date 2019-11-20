@@ -4,6 +4,21 @@ In order to use decent looking mathematical formulas inside the apps, it is vita
 
 ---
 
+Import the costum LaTeX feature via 
+
+```python
+# latex integration
+from os.path import dirname, join, split, abspath
+import sys, inspect
+currentdir = dirname(abspath(inspect.getfile(inspect.currentframe())))
+parentdir = join(dirname(currentdir), "shared/")
+sys.path.insert(0,parentdir) 
+from latex_support import LatexDiv, LatexSlider, LatexLabel, LatexLabelSet, LatexLegend
+```
+
+See also [Coding Style](Coding-Style) for further information regarding the code layout.
+
+---
 
 We can display inline and block equations in the **html descriptions** files. For inline math mode use `$ ... $` or `\( ... \)`, for block/display mode use `$$ ... $$` or `\[ ... \]`. 
 
