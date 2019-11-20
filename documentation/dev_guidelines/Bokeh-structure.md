@@ -4,7 +4,7 @@ The following file structure **must** be followed! Otherwise, the apps might run
 
 
 We develop the apps in [directory format](https://docs.bokeh.org/en/latest/docs/user_guide/server.html#directory-format). 
-A schematic description can be seen below <br>
+A schematic description can be seen below (taken from [Bokeh's site](https://docs.bokeh.org/en/latest/docs/user_guide/server.html))<br>
 ```
 myapp
    |

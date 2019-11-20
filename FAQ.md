@@ -5,11 +5,13 @@ If your question does not appear here, feel free to contanct [...]
 
 ## Overview
 01. [How to install Bokeh?](#howinstallbokeh)
-01. [Why do we have to use Bokeh version 1.0.2?](#whyversionx)
+01. [Why do we have to use the Bokeh version defined in the versions overview?](#whyversionx)
+01. [When trying to run my app I get a ModuleNotFoundError. What does it mean?](#modulenotfound)
 01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
 01. [How to install missing packages?](#installmissingpackages)
 01. [Downgrading Bokeh is not possible - what do I do?](#downgradingbokeh)
 01. [I cannot choose version x.xx in Anaconda. How can I get it anyway?](#installversionx)
+01. [After clicking on "Apply" in Anaconda, nothing happens. What should I do?](#applynotwork)
 
 <a name="howinstallbokeh"></a>
 
@@ -18,10 +20,23 @@ We suggest to use Anaconda for this. See the [installation guide](Installation-G
 
 <a name="whyversionx"></a>
 
-## Why do we have to use Bokeh version 1.0.2?
-We are aware that newer Bokeh versions exist.
+## Why do we have to use the Bokeh version defined in the versions overview?
+We always try to use the most recent Bokeh version available.
+However, depending on the packages used in the apps and changes made in Bokeh, some apps might not run correctly anymore due to conflicts. 
+Therefore, upgrading to newer versions also yields extra work to check every single app and guarantee its availability on the server. 
+Since Bokeh publishes new releases relatively fast and sometimes severe changes are made (especially in bokehjs which we use for our costum LaTeX functionalities) it may take some time until an upgrade is justifiable. <br>
+To ensure that testing of new or extended apps takes as little time as possible and runs smoothly, every developer should install the versions defined in our [version overview file](Current-Versions).
+
+<!-- 
 However, some packages needed for most of the apps do not run from Bokeh version 1.1.0 upwards. 
-Additionally, we are using Python 2 for the programs, but Bokeh will drop Python 2 support for new versions. See [here](https://github.com/bokeh/bokeh/wiki/BEP-5:-Python-2-Support-Timeline) for details.
+Additionally, we are using Python 2 for the programs, but Bokeh will drop Python 2 support for new versions. See [here](https://github.com/bokeh/bokeh/wiki/BEP-5:-Python-2-Support-Timeline) for details. -->
+
+<a name="modulenotfound"></a>
+
+## Module not found
+In case of a `ModuleNotFoundError` it might not be installed (anymore) in your Anaconda Environment. Just go to the Anaconda Navigator, search for the module that caused this error and install it like described in the [Installation Guide](Installaton-Guide). <br>
+Also have in mind the version of the module you are using! Sometimes older versions only work for Python 2 or a lower version of Python 3. <br>
+Further it might also be possible that you just mistyped the module name. 
 
 <a name="doesnotshowafterrefreshing"></a>
 
@@ -48,6 +63,10 @@ If the needed lower version is not available, you might have to add other channe
 ## I cannot choose version x.xx in Anaconda. How can I get it anyway?
 Go to `Environments` click `Channels` on the very top, `Add...` and copy the link to another Anaconda channel which provides this specific version.
 
-## Module not found
-not installed -> go to Anaconda Navigator 
+<a name="applynotwork"></a>
+
+## After clicking on "Apply" in Anaconda, nothing happens. What should I do?
+Usually a simple re-start of the Anaconda Navigator is enough to resolve this issue.
+If it still does not work, you might open a bug issue on [their Github page](https://github.com/Anaconda-Platform/anaconda-project/issues). 
+
 

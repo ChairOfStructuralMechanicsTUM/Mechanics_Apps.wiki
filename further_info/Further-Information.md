@@ -1,8 +1,8 @@
 ## Python
 
-<strong>Python tutorial</strong>: https://docs.python.org/2.7/tutorial/
+<strong>Python tutorial</strong>: https://docs.python.org/3.7/tutorial/
 
-<strong>Python Data Model</strong>: https://docs.python.org/2/reference/datamodel.html
+<strong>Python Data Model</strong>: https://docs.python.org/3/reference/datamodel.html
 
 <strong>Last 2.7 release</strong>: https://www.python.org/dev/peps/pep-0373/
 
@@ -11,7 +11,9 @@
 
 <strong>Bokeh User Guide</strong>: https://docs.bokeh.org/en/dev/docs/user_guide.html
 
-<strong>Bokeh Tutorial</strong>: https://hub.gke.mybinder.org/user/bokeh-bokeh-notebooks-0ywkca7g/notebooks/tutorial/00%20-%20Introduction%20and%20Setup.ipynb
+<strong>Bokeh Documentation</strong>: https://docs.bokeh.org/en/latest/docs/reference.html
+
+<strong>Bokeh Tutorial</strong>: https://mybinder.org/v2/gh/bokeh/bokeh-notebooks/master?filepath=tutorial%2F00%20-%20Introduction%20and%20Setup.ipynb
 
 <strong>Bokeh Forum</strong>: https://discourse.bokeh.org/
 

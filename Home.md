@@ -121,7 +121,7 @@ WIKIDOC PDFONLY -->
 
 Welcome to the Mechanics Apps wiki!
 
-This wiki is currently under construction. 
+** This wiki is currently under construction. **
 
 <!-- define variables for e.g. bokeh version such that it can be replaced in onyl one file -->
 
@@ -145,9 +145,11 @@ Table of Contents
 
 01. [Running Apps](Run-Apps)
 
-01. [FAQ](FAQ)
+01. [Current Versions](Current-Versions)
 
 01. [Further Links](Further-Information)
+
+01. [FAQ](FAQ)
 
 <!-- 01. most used bokeh objects in the apps; after dev guidelines
 like sliders, buttons, callbacks, figures... -->

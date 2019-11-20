@@ -5,7 +5,8 @@ This guide will in detail describe how to set up all required programms to run B
 [Mac](#mac)
 
 ## General Information
-Currently we use `Bokeh version 1.0.2` and `Python 2.7`.
+<!-- Currently we use `Bokeh version 1.0.2` and `Python 2.7`. -->
+The current versions of Bokeh and Python which are used for the apps can be found [here](Current-Versions).
 
 In summary these three components are important to work on the Mechanics Apps:
 <table>
@@ -14,15 +15,18 @@ In summary these three components are important to work on the Mechanics Apps:
     <tbody>
         <tr align="left">
             <td> <strong>Python/Bokeh</strong> </td>
-            <td> e.g. Anaconda, pip, ... </td>
+            <td> tools for managing required packages <br>
+                 e.g. Anaconda, pip, ... </td>
         </tr>
         <tr align="left">
             <td> <strong>Development environment</strong> </td>
-            <td> e.g. Spyder, VS Code, Notepad++, and many more </td>
+            <td> tools for efficient coding <br>
+                 e.g. Spyder, VS Code, Notepad++, and many more </td>
         </tr>
         <tr align="left">
             <td> <strong>GitHub-Link</strong> </td>
-            <td> locally manage the repository </td>
+            <td> locally manage the repository <br>
+                 e.g. GitHub Desktop </td>
         </tr>
     </tbody>
 </table>
@@ -38,22 +42,21 @@ For a detailed description on what and how to install everything needed for you 
 
 ### Recommended Software
 - [Anaconda](https://www.anaconda.com/)
-  - [Spyder](https://docs.spyder-ide.org/index.html)
-  - [VS Code](https://code.visualstudio.com/)
+- [Spyder](https://docs.spyder-ide.org/index.html) or [VS Code](https://code.visualstudio.com/)  (also available in Anaconda)
 - [GitHub Desktop](https://desktop.github.com/)
 <!-- make a table out of it; pictures on top, names at the bottom, both linked -->
 
 <br><br>
 
 > #### step 1: download Anaconda
-You can download Anaconda from their [official page](https://www.anaconda.com/distribution/).
-Make sure that you choose the Python 2.7 version of Anaconda!
+You can download Anaconda from their [official page](https://www.anaconda.com/distribution/). <br>
+Make sure that you choose the correct [Python version](Current-Versions) of Anaconda!
 
 Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed Windows version. <br>
 *Windows 7:*  Start -> Computer (right click) -> Properties <br>
 *Windows 10:* Start -> Settings -> System -> Info
 
-If you already have an installed Python 3 version of Anaconda, jump to (link).
+<!-- If you already have an installed Python 3 version of Anaconda, jump to (link). -->
 
 <br><br>
 
@@ -64,7 +67,7 @@ In case it does not show up in the list below, you might have to switch to `Not 
 
 [[/images/install_anaconda_bokeh.png]]
 
-Since we need a previous version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` an choose the version `1.0.2`.
+Since we need a previous version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` an choose the [currently used Bokeh version](Current-Versions).
 
 [[/images/install_anaconda_bokeh_version102.png|height=300px]]
 
