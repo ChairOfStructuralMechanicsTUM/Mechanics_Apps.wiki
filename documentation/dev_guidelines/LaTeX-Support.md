@@ -15,13 +15,14 @@ parentdir = join(dirname(currentdir), "shared/")
 sys.path.insert(0,parentdir) 
 from latex_support import LatexDiv, LatexSlider, LatexLabel, LatexLabelSet, LatexLegend
 ```
+See also [Coding Style](Coding-Style) for further information regarding the code layout. <br>
+
+Jump to:
 - [LatexDiv](#latexdiv)
 - [LatexSlider](#latexslider)
 - [LatexLabel](#latexlabel)
 - [LatexLabelSet](#latexlabel)
 - [LatexLegend](#latexlegend)
-
-See also [Coding Style](Coding-Style) for further information regarding the code layout.
 
 ---
 

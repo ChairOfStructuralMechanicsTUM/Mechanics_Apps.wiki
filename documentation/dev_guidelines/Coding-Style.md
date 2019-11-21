@@ -6,7 +6,9 @@ Please conform to the following coding style. This way, everyone can understand,
 - [import style](#import-style)
 - [global variables](#global-variables)
 - [plots](#plots)
+- [general remarks](#generalremarks)
 
+---
 
 <a name="namingconvenctions"></a>
 
@@ -28,7 +30,7 @@ For larger app names, you can also choose abbreviations, like `S3S_...` for name
 For instance note that in the [later example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_` in the internal imports. 
 
 ## slider titles
-For sliders use either the convention `name [unit]: value` or `symbol = value unit`, depending on symbols were defined in the description text before or not. <br>
+For sliders use either the convention `name [unit]: value` or `symbol = value unit`, depending on whether symbols were defined in the description text before or not. <br>
 You can see examples [here](LaTeX-Support#latexslider).
 
 ---
@@ -248,9 +250,13 @@ Do not just use the color names, i.e. `color="blue"`, but the explicitly defined
 
 ---
 
+<a name="generalremarks"></a>
+
 ## general remarks
-- Try to avoid very long and complex functions. It might be helpful to subdivide a function into several functions that partially solve a certain task.
+- Try to **avoid very long and complex functions**. It might be helpful to subdivide a function into several functions that partially solve a certain task.
 - Try to avoid very long scripts. It is usually not a good idea to have more than **500 lines** of code in one script, no one can understand this.
+- It is advisable to **define constants in an extra file** and explicitly import the specific constant variables where needed. Using this structure one can easily change their values without having to look through the whole code whether somewhere hardcoded constant values appear. If only a little amount of constants is used one can of course just place them on top of the main file, right after the imports. An example for a good use of constants would be initial slider values or external pictures loaded from `/static/images`.
+- **Align** the text, figures and widgets in a pleasant way. Single parts should not stick out but follow mostly flush left and right format. If it is not possible to strictly align everything both left and right, aim at prominent marks like the start of plots, buttons, etc.
 
 
 <br><br><br>
