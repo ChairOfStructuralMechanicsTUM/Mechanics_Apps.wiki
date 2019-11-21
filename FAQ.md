@@ -9,6 +9,7 @@ If your question does not appear here, feel free to contanct [...]
 01. [When trying to run my app I get a ModuleNotFoundError. What does it mean?](#modulenotfound)
 01. [VS Code keeps throwing warnings but the app runs as expected. Do I have to worry?](#vscodeproblems)
 01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
+01. [How to load svg images?](#svgimage)
 01. [How to install missing packages?](#installmissingpackages)
 01. [Downgrading Bokeh is not possible - what do I do?](#downgradingbokeh)
 01. [I cannot choose version x.xx in Anaconda. How can I get it anyway?](#installversionx)
@@ -34,7 +35,7 @@ Additionally, we are using Python 2 for the programs, but Bokeh will drop Python
 
 <a name="modulenotfound"></a>
 
-## Module not found
+## When trying to run my app I get a ModuleNotFoundError. What does it mean?
 In case of a `ModuleNotFoundError` it might not be installed (anymore) in your Anaconda Environment. Just go to the Anaconda Navigator, search for the module that caused this error and install it like described in the [Installation Guide](Installaton-Guide). <br>
 Also have in mind the version of the module you are using! Sometimes older versions only work for Python 2 or a lower version of Python 3. <br>
 Further it might also be possible that you just mistyped the module name. 
@@ -50,6 +51,12 @@ For example it could assume import errors when loading the costum LaTeX integrat
 ## My app works, but does not show after refreshing the page. What is the problem?
 Most likely some `ColumnDatasource` was not cleared as it is not instantiated in the main file.
 Please have a look at the detailed description in (link).
+
+<a name="svgimage"></a>
+
+## How to load svg images?
+Sometimes you may notice that pictures you want to include in your Bokeh plot do not appear. In case of svg images, you need to make sure that they contain the width and height attribute inside the svg tag at the beginning of your svg data. E.g. `<svg height="512pt" width="512pt" viewBox="-32 0 512 512" xmlns="http://www.w3.org/2000/svg">` <br>
+The position of height and width inside this tag does not matter.
 
 <a name="installmissingpackages"></a>
 
@@ -68,12 +75,15 @@ If the needed lower version is not available, you might have to add other channe
 <a name="installversionx"></a>
 
 ## I cannot choose version x.xx in Anaconda. How can I get it anyway?
-Go to `Environments` click `Channels` on the very top, `Add...` and copy the link to another Anaconda channel which provides this specific version.
+Go to `Environments` click `Channels` on the very top, `Add...` and copy the link to another Anaconda channel which provides this specific version. Finally confirm by pressing the enter key. <br>
+Currently adding `conda-forge` might cause Anaconda to freeze. You can in general also install packages from a different channel using `conda install -c channelname packagename` in the terminal. This way, you don't have to add the whole channel. <br>
+If you don't want the latest version, you can add the specific version number after the packagename. As an example for downloading and installing nodejs, version 12.12.0, from conda-forge use `conda install -c conda-forge nodejs=12.12.0`. <br>
+Too find a channel providing your desired version, search at https://anaconda.org/.
 
 <a name="applynotwork"></a>
 
 ## After clicking on "Apply" in Anaconda, nothing happens. What should I do?
-Usually a simple re-start of the Anaconda Navigator is enough to resolve this issue.
+Usually a simple re-start of the Anaconda Navigator is enough to resolve this issue. <br>
 If it still does not work, you might open a bug issue on [their Github page](https://github.com/Anaconda-Platform/anaconda-project/issues). 
 
 

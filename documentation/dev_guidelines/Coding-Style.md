@@ -6,6 +6,7 @@ Please conform to the following coding style. This way, everyone can understand,
 - [import style](#import-style)
 - [global variables](#global-variables)
 - [plots](#plots)
+- [colors](#colors)
 - [general remarks](#generalremarks)
 
 ---
@@ -243,9 +244,12 @@ Every plot (to be clarified) should have the svg-tool in order to download the f
 ---
 
 ## colors
-Use the [official TUM colors](https://portal.mytum.de/corporatedesign/index_html/stylesweb/index_farben) if possible. <br>
+Use the [official TUM colors](https://portal.mytum.de/corporatedesign/index_html/stylesweb/index_farben)! <br>
+
 Blue and black for basic plots/lines. <br>
 Green and orange if more objects/lines are visible in the plot. <br>
+Force arrows should be colored in orange, except if they could overlap and need to be distinguished (like in the Maxwell Reciprocity app).  <br>
+
 Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes which can be found on the linked page. You have to login with your TUM mail and password to gain access.
 
 ---

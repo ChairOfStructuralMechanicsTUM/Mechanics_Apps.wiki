@@ -1,5 +1,9 @@
 In this section we list deprecated functions and propose a possible replacement. <br>
-If you encounter any deprecated function which is not listed here, feel free to contact [...] <br>
+If you encounter any deprecated function which is not listed here, feel free to contact your supervisor. <br>
+
+---
+
+## Bokeh functions
 
 
 ### Periodic Callback
@@ -20,8 +24,68 @@ curdoc().remove_periodic_callback(callback_id)
 - call remove function using the callback ID instead of callback function foo
 
 
+<!-- ### max_label_width
+The attribute `max_label_width` was a costum attribute for `LatexLegend` to define the size.
+**TODO:** check code again, adjusting the size does not work well (only if > max size) -->
 
 
-maybe include a folder where each used bokeh function per app is listed
--> faster to spot deprecated functions and replace them <br>
-or use the github search in the repository
+
+
+---
+
+## Python functions
+Since the apps were originally developed using Python 2.7, maybe some old functions still exist. <br>
+If you find any, please tell your supervisor and create a new branch fixing this issue.
+
+### from __future__ import division
+Not really deprecated but unnecessary in Python 3. <br>
+Usually one can remove future imports since they were meant to smoothly transition from Python 2 to Python 3. In case of strange plotting behaviors it could be the case, that some former floor division (integer division) has now become a true division (float division) due to Python 3.
+```python
+# Python 2
+5/2 = 2
+
+# Python 3
+5/2  = 2.5
+5//2 = 2
+```
+
+### lambda function definition
+old:
+```python
+lam_fun = lambda(x): (2*a*x)
+```
+
+new:
+```python
+lam_fun = lambda x: (2*a*x)
+```
+
+### __div__ definition
+For custom division functionality in user defined classes (like in SDOF). <br>
+In Python 2 only `__div__` was needed. In Python 3 you can define `__truediv__` and `__floordiv__`
+
+old: 
+```python
+def __div__(self,a):
+        return Coord(self.x/a,self.y/a)
+```
+
+new:
+```python
+def __truediv__(self,a):
+        return Coord(self.x/a,self.y/a)
+```
+
+### print
+In Python 2, `print` was a keyword. However in Python 3 it is a function `print()`. <br>
+
+old
+```python
+print "Hello World!"
+```
+
+new
+```python
+print("Hello World!")
+```
+
