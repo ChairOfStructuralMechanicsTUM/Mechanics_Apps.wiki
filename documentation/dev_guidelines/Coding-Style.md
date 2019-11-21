@@ -27,6 +27,10 @@ For larger app names, you can also choose abbreviations, like `S3S_...` for name
 
 For instance note that in the [later example](#mainfilestructure) file for the main file structure we abbreviate `App Name` with `AN_` in the internal imports. 
 
+## slider titles
+For sliders use either the convention `name [unit]: value` or `symbol = value unit`, depending on symbols were defined in the description text before or not. <br>
+You can see examples [here](LaTeX-Support#latexslider).
+
 ---
 
 <a name="mainfilestructure"></a>
@@ -144,6 +148,8 @@ from AN_helper import (
         TX0, TY0
         )
 ```
+
+Also make sure to delete imports that are not needed in the final code version to avoid confusion.
 
 ---
 
