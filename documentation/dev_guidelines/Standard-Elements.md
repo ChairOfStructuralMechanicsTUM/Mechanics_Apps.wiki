@@ -15,7 +15,13 @@ link to code
     - slider
     - buttons
     - play/pause buttons
-    - figure
+    - [figure](#figures)
+      - [pan](#pan)
+      - [reset](#reset)
+      - [hover](#hover)
+      - [wheelzoom](#wheelzoom)
+      - [yzoom_in / yzoom_out](#yzoom)
+      - [svg save](#svg-save)
 
 # SDOF structure
 
@@ -500,7 +506,7 @@ two example images - different view
 [[/images/icon_reset.png|height=15px]] Click on this symbol to reset the plot to its original position.
 
 #### hover
-(image) When active, you can hover over graphs and investigate the coordinates of the point of interest.
+[[/images/icon_reset.png]] When active, you can hover over graphs and investigate the coordinates of the point of interest.
 
 The position of the tooltip which opens when hovering over a data point can be adjusted:
 ```python
@@ -518,6 +524,7 @@ Usually the default setting is good enough though.
 fig.add_tools(WheelZoomTool(speed=0.005))
 ```
 
+<a name="yzoom"></a>
 
 #### yzoom_in / yzoom_out
 (image) With this tool being active, you can zoom in and out the y-plane by clicking on the symbol. The x-range of the plot will still be fixed, only the y-range changes. <br>
