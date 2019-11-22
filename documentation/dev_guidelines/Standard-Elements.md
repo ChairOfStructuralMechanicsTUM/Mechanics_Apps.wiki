@@ -466,6 +466,73 @@ figure_name = figure(title="Example Figure", x_range=(-1,5), y_range=(-0.5,2.5),
 define standard range, size, tools?
 
 
+### important tools
+Basic tools that appear in most of the apps are listed here. <br>
+One can include these tools in differnt coding styles.
+The most common use here is 
+```python
+from bokeh.plotting import figure
+fig = figure(title="test figure", tools="pan, reset", toolbar_location="right")
+```
+As an alternative you can also import the tools separately if you need to change the default settings of that tool.
+```python
+from bokeh.plotting import figure
+from bokeh.models.tools import ResetTool
+fig = figure(title="test figure")
+fig.add_tools(ResetTool())
+fig.toolbar_location = "right"
+```
+
+
+#### pan
+(image)  Click on the image and move it around while holding the mouse button.
+
+
+By adding a dimensions tag, you can also set the pan tool to only pan in x- or y-direction.
+```python
+fig.add_tools(PanTool(dimensions="width"))  # x-direction
+fig.add_tools(PanTool(dimensions="height")) # y-direction
+```
+
+two example images - different view
+
+#### reset
+[[/images/icon_reset.png|height=15px]] Click on this symbol to reset the plot to its original position.
+
+#### hover
+(image) When active, you can hover over graphs and investigate the coordinates of the point of interest.
+
+The position of the tooltip which opens when hovering over a data point can be adjusted:
+```python
+fig.add_tools(HoverTool(attachment="right")) # always display right to the point
+```
+By default it is placed automatically such that it fits into the plot.
+
+#### wheelzoom
+With this tool being active, you can zoom in and out using the mouse wheel. Place the curser over the area you want to zoom. <br>
+This can be fixed for only y- or x-dimension, like in [pan](#pan). <br>
+
+Additionally, the speed can be set here. Values should be between 0.001 and 0.09. <br>
+Usually the default setting is good enough though.
+```python
+fig.add_tools(WheelZoomTool(speed=0.005))
+```
+
+
+#### yzoom_in / yzoom_out
+(image) With this tool being active, you can zoom in and out the y-plane by clicking on the symbol. The x-range of the plot will still be fixed, only the y-range changes. <br>
+The same tool also exists for the x-plane.
+
+
+
+#### svg save
+(image) Clicking on this tool opens a download dialog. Figures with this tool provided will be saved as an image in svg format.
+
+
+#### further tools
+Bokeh offers a lot more tools which can be found in their [documentation](http://docs.bokeh.org/en/latest/docs/reference/models/tools.html). <br>
+Even custom tools can be coded in JavaScript.
+
 
 
 
