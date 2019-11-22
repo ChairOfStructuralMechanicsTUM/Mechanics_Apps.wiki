@@ -36,7 +36,7 @@ Additionally, we are using Python 2 for the programs, but Bokeh will drop Python
 <a name="modulenotfound"></a>
 
 ## When trying to run my app I get a ModuleNotFoundError. What does it mean?
-In case of a `ModuleNotFoundError` it might not be installed (anymore) in your Anaconda Environment. Just go to the Anaconda Navigator, search for the module that caused this error and install it like described in the [Installation Guide](Installaton-Guide). <br>
+In case of a `ModuleNotFoundError` it might not be installed (anymore) in your Anaconda Environment. Just go to the Anaconda Navigator, search for the module that caused this error and install it like described in the [Installation Guide](Installation-Guide). <br>
 Also have in mind the version of the module you are using! Sometimes older versions only work for Python 2 or a lower version of Python 3. <br>
 Further it might also be possible that you just mistyped the module name. 
 
