@@ -514,7 +514,7 @@ fig.add_tools(HoverTool(attachment="right")) # always display right to the point
 ```
 By default it is placed automatically such that it fits into the plot.
 
-#### wheelzoom
+#### wheelzoom [[/images/icon_reset.png]]
 With this tool being active, you can zoom in and out using the mouse wheel. Place the curser over the area you want to zoom. <br>
 This can be fixed for only y- or x-dimension, like in [pan](#pan). <br>
 
