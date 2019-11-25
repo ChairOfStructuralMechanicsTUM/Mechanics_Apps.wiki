@@ -1,7 +1,7 @@
 # FAQ - Frequently Asked Questions
 
 This site lists frequently asked questions and gives solutions by a short description and/or related links to the dedidcated wiki pages. <br>
-If your question does not appear here, feel free to contanct [...]
+If your question does not appear here, feel free to contact your supervisor.
 
 ## Overview
 01. [How to install Bokeh?](#howinstallbokeh)
@@ -61,16 +61,16 @@ The position of height and width inside this tag does not matter.
 <a name="installmissingpackages"></a>
 
 ## How to install missing packages?
-Anaconda -> Environments -> Dropdown `Not installed` -> search package
-Mark the box on the left or right click for `Mark for specific installation version` an choose the version.
+Anaconda -> Environments -> Dropdown `Not installed` -> search package <br>
+Mark the box on the left, or right click for `Mark for specific installation version` and choose the version. <br>
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
 
 <a name="downgradingbokeh"></a>
 
 ## Downgrading Bokeh is not possible - what do I do?
 If downgrading the current installation of Bokeh in Anaconda is not possible, most likely other packages depend on the newer version.
-In most cases this issue is resolved by deleting dask (parallel Python module), which is not necessary for running Bokeh.
-If the needed lower version is not available, you might have to add other channels to Anaconda. See (link)
+In most cases this issue is resolved by deleting `dask` (parallel Python module), which is not necessary for running Bokeh.
+If the required lower version is not available, you might have to add other channels to Anaconda. See the [Anaconda Documentation](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/).
 
 <a name="installversionx"></a>
 
@@ -78,7 +78,7 @@ If the needed lower version is not available, you might have to add other channe
 Go to `Environments` click `Channels` on the very top, `Add...` and copy the link to another Anaconda channel which provides this specific version. Finally confirm by pressing the enter key. <br>
 Currently adding `conda-forge` might cause Anaconda to freeze. You can in general also install packages from a different channel using `conda install -c channelname packagename` in the terminal. This way, you don't have to add the whole channel. <br>
 If you don't want the latest version, you can add the specific version number after the packagename. As an example for downloading and installing nodejs, version 12.12.0, from conda-forge use `conda install -c conda-forge nodejs=12.12.0`. <br>
-Too find a channel providing your desired version, search at https://anaconda.org/.
+To find a channel providing your desired version, search at https://anaconda.org/.
 
 <a name="applynotwork"></a>
 
