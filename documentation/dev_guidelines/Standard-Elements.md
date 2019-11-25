@@ -489,6 +489,17 @@ fig.add_tools(ResetTool())
 fig.toolbar_location = "right"
 ```
 
+In this snippet we list all tools described below. If you need other tools, see [further tools](#further-tools).
+
+```python
+# tools attribute in figure object
+tools="pan, reset, hover, ywheel_zoom, yzoom_in, yzoom_out, save"
+output_backend = "svg"  # set this attribute for svg save (default is png)
+
+# alternative using imports
+from bokeh.models.tools import PanTool, ResetTool, HoverTool, WheelZoomTool, ZoomInTool, ZoomOutTool, SaveTool
+```
+
 
 #### pan
 (image)  Click on the image and move it around while holding the mouse button.
