@@ -68,8 +68,8 @@ Click on the green `Apply` button at the lower right. A new window opens. Wait u
 <a name="downgradingbokeh"></a>
 
 ## Downgrading Bokeh is not possible - what do I do?
-If downgrading the current installation of Bokeh in Anaconda is not possible, most likely other packages depend on the newer version.
-In most cases this issue is resolved by deleting `dask` (parallel Python module), which is not necessary for running Bokeh.
+If downgrading or upgrading the current installation of Bokeh in Anaconda is not possible, most likely other packages depend on the currently installed version. Try to remove them and start the downgrade or upgrade again. <br>
+In most cases this issue is resolved by deleting `dask` (parallel Python module), which is not necessary for running Bokeh. <br>
 If the required lower version is not available, you might have to add other channels to Anaconda. See the [Anaconda Documentation](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/).
 
 <a name="installversionx"></a>
