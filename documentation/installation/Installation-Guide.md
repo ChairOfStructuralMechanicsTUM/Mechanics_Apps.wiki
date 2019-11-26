@@ -75,6 +75,13 @@ Since we need a previous version of Bokeh, right click on the box on the left ne
 Click on the green `Apply` button at the lower right. A new window opens. Wait until Anaconda has checked dependencies. Click on `Apply` in the new window and wait until the installation is finished. 
 If you get dependency errors which cannot be resolved, you might have to remove the `dask` package before. Simply search for `dask`, select it in the upcoming list, click on the box to the left and choose `Mark for removal`. Then click on the green `Apply` again. To abort, click the red `Clear` button at the lower right.
 
+If this selection is grayed out, please close and start Anaconda again.
+
+You can also use the Anaconda prompt and type in `conda install packagename=1.2` to install `packagename` in version `1.2`.
+
+It is also possible that you might have to remove some packages like `dask` and `dask core` if switching the version fails. See the [FAQ](FAQ) for this problem.
+
+
 <br><br>
 
 > #### step 3: install nodejs and tornado
