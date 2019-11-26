@@ -494,7 +494,7 @@ In this snippet we list all tools described below. If you need other tools, see 
 ```python
 # tools attribute in figure object
 tools="pan, reset, hover, ywheel_zoom, yzoom_in, yzoom_out, save"
-output_backend = "svg"  # set this attribute for svg save (default is png)
+output_backend="svg"  # set this attribute for svg save (default is png)
 
 # alternative using imports
 from bokeh.models.tools import PanTool, ResetTool, HoverTool, WheelZoomTool, ZoomInTool, ZoomOutTool, SaveTool
@@ -545,6 +545,17 @@ The same tool also exists for the x-plane.
 
 #### svg save
 (image) Clicking on this tool opens a download dialog. Figures with this tool provided will be saved as an image in svg format.
+
+```python
+fig = figure(title="test figure", tools="save", output_backend="svg")
+
+# or
+fig = figure(title="test figure", tools="")
+fig.add_tools(SaveTool())
+fig.output_backend = "svg"
+```
+
+**WARNING**: This currently does not work if the figure contains [Arrow](https://docs.bokeh.org/en/latest/docs/reference/models/annotations.html?#bokeh.models.annotations.Arrow) glyphs! In this case use the default canvas output, which provides images in png format.
 
 
 #### further tools
