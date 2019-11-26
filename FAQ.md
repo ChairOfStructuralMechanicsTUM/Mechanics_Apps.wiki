@@ -11,7 +11,7 @@ If your question does not appear here, feel free to contact your supervisor.
 01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
 01. [How to load svg images?](#svgimage)
 01. [How to install missing packages?](#installmissingpackages)
-01. [Downgrading Bokeh is not possible - what do I do?](#downgradingbokeh)
+01. [Changing the Bokeh version is not possible - what do I do?](#downgradingbokeh)
 01. [I cannot choose version x.xx in Anaconda. How can I get it anyway?](#installversionx)
 01. [After clicking on "Apply" in Anaconda, nothing happens. What should I do?](#applynotwork)
 
@@ -67,10 +67,10 @@ Click on the green `Apply` button at the lower right. A new window opens. Wait u
 
 <a name="downgradingbokeh"></a>
 
-## Downgrading Bokeh is not possible - what do I do?
+## Changing the Bokeh version is not possible - what do I do?
 If downgrading or upgrading the current installation of Bokeh in Anaconda is not possible, most likely other packages depend on the currently installed version. Try to remove them and start the downgrade or upgrade again. <br>
-In most cases this issue is resolved by deleting `dask` (parallel Python module), which is not necessary for running Bokeh. <br>
-If the required lower version is not available, you might have to add other channels to Anaconda. See the [Anaconda Documentation](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/).
+In most cases this issue is resolved by deleting `dask` (parallel Python module), which is not necessary for running Bokeh. You might also have to remove `dask-core` which in turn will remove several other packages like `scikit-image`. Therefore it is recommended to create a new Anaconda Environment (tab Environments, Create icon at the bottom) if you already use Anaconda for other projects.<br>
+If the required version is not available, you might have to add other channels to Anaconda. See the [Anaconda Documentation](https://docs.anaconda.com/anaconda/navigator/tutorials/manage-channels/).
 
 <a name="installversionx"></a>
 
