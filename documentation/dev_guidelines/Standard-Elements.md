@@ -14,14 +14,16 @@ link to code
 - Bokeh elements
     - slider
     - buttons
-    - play/pause buttons
+        - normal buttons
+        - play/pause buttons
+        - radio buttons
     - [figure](#figures)
-      - [pan](#pan)
-      - [reset](#reset)
-      - [hover](#hover)
-      - [wheelzoom](#wheelzoom)
-      - [yzoom_in / yzoom_out](#yzoom)
-      - [svg save](#svg-save)
+        - [pan](#pan)
+        - [reset](#reset)
+        - [hover](#hover)
+        - [wheelzoom](#wheelzoom)
+        - [yzoom_in / yzoom_out](#yzoom)
+        - [svg save](#svg-save)
 
 # SDOF structure
 

@@ -143,7 +143,9 @@ Table of Contents
     01. [LaTeX Support](LaTeX-Support)
     01. [Deprecated Functions](Deprecated-Functions)
 
-01. [Running Apps](Run-Apps)
+01. [Creating an App](Creating-Apps)
+
+01. [Run an App](Run-Apps)
 
 01. [Current Versions](Current-Versions)
 
