@@ -20,19 +20,19 @@ The basic files you will **always** need are
 - main.py
 - description.html
 
-To provide a good overview and structure of your code, these files are suggested on top of the basic files:
+To provide a **good overview and structure** of your code, these files are suggested on top of the basic files:
 - TA_constants.py
 - TA_costum_class.py
 
-If you need to include images into your app, build the folder
+If you need to include **images** into your app, build the folder
 - /static/images
 
-In case you want to hide models like sliders or buttons, you will need a costum css style file:
+In case you want to **hide models** like sliders or buttons, you will need a costum css style file:
 - /templates/index.html
 - /templates/styles.css
 
 
-You will also find the classes for building an SDOF system if needed. Please use the classes located in the Template App and not the classes defined in the SDOF app, since additional functionality is provided here.
+You will also find the classes for building an **SDOF system** if needed. Please use the classes located in the Template App and not the classes defined in the SDOF app, since additional functionality is provided here.
 - TA_Coord.py
 - TA_Mass.py
 - TA_Spring.py
@@ -41,7 +41,7 @@ You will also find the classes for building an SDOF system if needed. Please use
 
 #### minimum code philosophy
 
-This does not mean to write as short code as possible. Use precise variable names, make use of comments, nicely layout your code. <br>
+This does **not** mean to write as short code as possible. Use precise variable names, make use of comments, nicely layout your code. <br>
 However, unused variables, imports, or whatsoever don't belong in the final version.
 
 If you don't need some of the template files or folders, just delete them. At the latest when finalizing your app, delete unused files, imports, etc.
@@ -59,3 +59,6 @@ suggested code structure in main -->
 
 [[/images/main_file_structure.png]]
 <!-- maybe as svg from bokeh plot -->
+
+
+[Next page (Run Apps)](Run-Apps)
