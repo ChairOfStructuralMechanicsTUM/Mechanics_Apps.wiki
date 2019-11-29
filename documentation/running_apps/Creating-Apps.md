@@ -1,12 +1,15 @@
 If you have to create your first completely new app, you will find some guidance in this section. <br>
 
+<!-- change template app link if merged to master -->
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
+
 ---
 
 ### Quick Guide
 
-- copy template app (file structure plus important models)
+- copy the [Template App] (file structure plus important models)
 - delete stuff you don't need
-- have a look at [Standard Elements](Standard-Elements)
+- have a look at [Standard Elements](Standard-Elements) for more models
 
 ---
 
@@ -14,7 +17,7 @@ If you have to create your first completely new app, you will find some guidance
 
 #### general
 
-In the Template App you will find the most used Bokeh models in our apps. Additionally, a detailed description of the file structures can be found. <br>
+In the [Template App] you will find the most used Bokeh models in our apps. Additionally, a detailed description of the file structures can be found. <br>
 
 The basic files you will **always** need are
 - main.py

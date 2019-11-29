@@ -250,7 +250,10 @@ Blue and black for basic plots/lines. <br>
 Green and orange if more objects/lines are visible in the plot. <br>
 Force arrows should be colored in orange, except if they could overlap and need to be distinguished (like in the Maxwell Reciprocity app).  <br>
 
-Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes which can be found on the linked page. You have to login with your TUM mail and password to gain access.
+Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes which can be found on the linked page or the [Template App](Creating-Apps). You have to login with your TUM mail and password to gain access. <br>
+
+__Remark__: We use official TUM colors since these apps are also sometimes presented at conferences. <br>
+If your app follows other purposes or you are not a TUM member but like the idea, you can of course use different colors of your preference.
 
 ---
 

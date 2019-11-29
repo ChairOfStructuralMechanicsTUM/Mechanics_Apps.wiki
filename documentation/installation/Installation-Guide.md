@@ -81,6 +81,7 @@ It is also possible that you might have to remove some packages like `dask` and 
 
 > #### step 3: install nodejs and tornado
 `nodejs` and `tornado` are packages for network applications which is crucial for using Bokeh. It can be installed the same way as described above, just search for their respective names instead of Bokeh.
+Please do not install the latest version but the versions defined [here](Current-Versions).
 
 <br><br>
 
