@@ -83,16 +83,7 @@ curdoc().title = split(dirname(__file__))[-1].replace('_',' ').replace('-',' ') 
 ```
 
 This code snippet shows the basic structure of every `main.py`. <br>
-
-
-
-# TODO: 
-provide a template for this
-maybe even a template folder including static/images, etc.
-
-include picture similar to [here](https://github.com/nasa/trick/wiki/ATutArchitecture)
-
-See dummy app for an example.
+For a more detailed suggestion of how to structure your code, please have a look at the [Template App](Creating-Apps).
 
 ---
 
@@ -221,25 +212,37 @@ plot.circle(x='x', y='y', source=cds)
 You can find more examples [here](http://christophe.vandeplas.com/2011/06/python-global-variables.html) and [here](https://stackoverflow.com/questions/8056130/immutable-vs-mutable-types) if you are not yet familiar with this concept. Also please try to understand the examples above and code own examples to get a better understanding. For links to further information about Python have a look at [this page](Further-Information). <br>
 
 
-<sub>
+<!-- <sub>
 In case there is really no way to avoid variables marked with the global keyword (if you think there isn't, please contanct your supervisor before finalizing the app), 
 use the following naming convention: `gl[APPNAME][VARNAME]` <br>
 So to define the velocity in the Collision app for example, use `glCollisionVelocity`.
-</sub>
+</sub> -->
+
+As a suggested naming convention use `glob_var(s)` or `global_var(s)`.
+The point is, that it should be clear which variables are used and altered globally. <br>
+In principle it would be enough to just use one dictionary and name the keys like the variables you would have defined, but for the sake of clarity in some cases more dicts or lists make sense.
+
+
+```python
+# definition example
+global_vars = dict(callback_id=callback_id,
+                   current_x = 0.0,
+                   current_v = 0.0)...
+glob_fun_list = [foo1, foo2, foo3]
+
+# call example
+global_vars["callback_id"]
+glob_fun_list[0]
+```
 
 ---
 
 ## plots
+For all plots/figures it holds that you should use as few tools as possible. Only provide tools that are really beneficial when it comes to analyze the output.
 
-**TODO:** explain most important tools and link to the rest
-- pan
-- yzoom
-- hover
-- reset
-Maybe put this in standard elements. Also describe how to link figures (like in Sampling) <br>
+Every plot (to be clarified) should have the svg-tool in order to download the figure in svg format (__Remark__: does not work if Arrow glyph is involved). Also we conventionally do not show the Bokeh logo above the toolbar. This is achieved by `fig.toolbar.logo = None`, where `fig` is the figure object. Alternatively, if you don't need any tools at all, one can also hide the logo directly when building the figure as in `fig = figure(title="my figure", toolbar_location=None)`.
 
-For all plots/figures it holds that you should use as few tools as possible. Only provide tools that are really beneficial when it comes to analyze the output. <br>
-Every plot (to be clarified) should have the svg-tool in order to download the figure in svg format. Also we conventionally do not show the Bokeh logo above the toolbar. This is achieved by `fig.toolbar.logo = None`, where `fig` is the figure object. Alternatively, if you don't need any tools at all, one can also hide the logo directly when building the figure as in `fig = figure(title="my figure", toolbar_location=None)` **TODO:** check again in new Bokeh version
+A list of important tools can be found in [Standard Elements](Standard-Elements).
 
 ---
 
@@ -250,7 +253,7 @@ Blue and black for basic plots/lines. <br>
 Green and orange if more objects/lines are visible in the plot. <br>
 Force arrows should be colored in orange, except if they could overlap and need to be distinguished (like in the Maxwell Reciprocity app).  <br>
 
-Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes which can be found on the linked page or the [Template App](Creating-Apps). You have to login with your TUM mail and password to gain access. <br>
+Do not just use the color names, i.e. `color="blue"`, but the explicitly defined hex-codes `color="#3070b3"` which can be found on the linked page or the [Template App](Creating-Apps). You have to login with your TUM mail and password to gain access. <br>
 
 __Remark__: We use official TUM colors since these apps are also sometimes presented at conferences. <br>
 If your app follows other purposes or you are not a TUM member but like the idea, you can of course use different colors of your preference.

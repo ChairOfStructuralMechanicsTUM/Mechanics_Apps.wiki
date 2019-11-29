@@ -126,14 +126,11 @@ Welcome to the Mechanics Apps wiki!
 <!-- define variables for e.g. bokeh version such that it can be replaced in onyl one file -->
 
 
-Table of Contents
+**Table of Contents**
 
 01. [Introduction](Introduction)
 
 01. [Installation Guide](Installation-Guide)
-    01. [Windows](Installation-Guide#windows)
-    01. [Linux](Installation-Guide#linux)
-    01. [Mac](Installation-Guide#mac)
 
 01. [Development Guidelines](Development-Guidelines)
     01. [General Workflow](General-Workflow)

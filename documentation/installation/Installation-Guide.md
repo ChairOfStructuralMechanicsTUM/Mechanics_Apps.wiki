@@ -48,7 +48,7 @@ Make sure that you choose the correct [Python version](Current-Versions) of Anac
 
 Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed operating sytem. <br>
 For Windows you can find this info here: <br>
-*Windows 7:* &nbsp Start -> Computer (right click) -> Properties <br>
+*Windows 7:* &nbsp; Start -> Computer (right click) -> Properties <br>
 *Windows 10:* Start -> Settings -> System -> Info
 
 <!-- If you already have an installed Python 3 version of Anaconda, jump to (link). -->
