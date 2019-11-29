@@ -4,16 +4,23 @@ This site lists frequently asked questions and gives solutions by a short descri
 If your question does not appear here, feel free to contact your supervisor.
 
 ## Overview
+
+### Installation
 01. [How to install Bokeh?](#howinstallbokeh)
 01. [Why do we have to use the Bokeh version defined in the versions overview?](#whyversionx)
-01. [When trying to run my app I get a ModuleNotFoundError. What does it mean?](#modulenotfound)
-01. [VS Code keeps throwing warnings but the app runs as expected. Do I have to worry?](#vscodeproblems)
-01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
-01. [How to load svg images?](#svgimage)
 01. [How to install missing packages?](#installmissingpackages)
 01. [Changing the Bokeh version is not possible - what should I do?](#downgradingbokeh)
 01. [I cannot choose version x.xx in Anaconda. How can I get it anyway?](#installversionx)
 01. [After clicking on "Apply" in Anaconda, nothing happens. What should I do?](#applynotwork)
+
+### Warnings and Errors
+01. [How to load svg images?](#svgimage)
+<!-- 01. [Callback function already removed] -->
+01. [When trying to run my app I get a ModuleNotFoundError. What does it mean?](#modulenotfound)
+01. [VS Code keeps throwing warnings but the app runs as expected. Do I have to worry?](#vscodeproblems)
+01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
+
+---
 
 <a name="howinstallbokeh"></a>
 
