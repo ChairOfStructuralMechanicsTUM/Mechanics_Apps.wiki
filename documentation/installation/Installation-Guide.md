@@ -1,8 +1,6 @@
 # Introduction
 This guide will in detail describe how to set up all required programms to run Bokeh and being able to start programming apps. <br>
-[Windows](#windows) <br>
-[Linux](#linux) <br>
-[Mac](#mac)
+
 
 ## General Information
 <!-- Currently we use `Bokeh version 1.0.2` and `Python 2.7`. -->
@@ -36,14 +34,10 @@ For a detailed description on what and how to install everything needed for you 
 ---
 <br>
 
-<a name="windows"></a>
-
-# Windows
-
 ### Recommended Software
 - [Anaconda](https://www.anaconda.com/)
 - [Spyder](https://docs.spyder-ide.org/index.html) or [VS Code](https://code.visualstudio.com/)  (also available in Anaconda)
-- [GitHub Desktop](https://desktop.github.com/)
+- [GitHub Desktop](https://desktop.github.com/) (only for Windows and Mac)
 <!-- make a table out of it; pictures on top, names at the bottom, both linked -->
 
 <br><br>
@@ -52,8 +46,9 @@ For a detailed description on what and how to install everything needed for you 
 You can download Anaconda from their [official page](https://www.anaconda.com/distribution/). <br>
 Make sure that you choose the correct [Python version](Current-Versions) of Anaconda!
 
-Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed Windows version. <br>
-*Windows 7:*  Start -> Computer (right click) -> Properties <br>
+Depending on your system architecture either use the 64-bit or 32-bit variant. Usually nowadays every modern computer uses 64-bit. If you are not sure which architecture your computer uses, have a look at the settings of your installed operating sytem. <br>
+For Windows you can find this info here: <br>
+*Windows 7:* &nbsp Start -> Computer (right click) -> Properties <br>
 *Windows 10:* Start -> Settings -> System -> Info
 
 <!-- If you already have an installed Python 3 version of Anaconda, jump to (link). -->
@@ -118,20 +113,6 @@ Change the path of the location where you want to build the repository locally o
 
 
 Congratulations! You have now installed all important programms and packages to start coding. See [this page](Run-Apps) to learn how to locally run a Bokeh app. 
-
----
-<br>
-
-<a name="linux"></a>
-
-# Linux (Ubuntu)
-
----
-<br>
-
-<a name="mac"></a>
-
-# Mac
 
 
 <br><br><br>
