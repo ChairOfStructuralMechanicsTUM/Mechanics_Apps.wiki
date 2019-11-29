@@ -188,14 +188,13 @@ fig.add_tools(PanTool(dimensions="width"))  # x-direction
 fig.add_tools(PanTool(dimensions="height")) # y-direction
 ```
 
-[[/images/tool_default.png|width=200px]] [[/images/tool_howto_pan.png|width=200px]]
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_pan.png|width=300px]]
 
-two example images - different view
 
 #### [[/images/tool_icon_reset.png|height=20px]] reset
 Click on this symbol to reset the plot to its original position.
 
-[[/images/tool_howto_pan.png|width=250px]] [[/images/tool_default.png|width=250px]]
+[[/images/tool_howto_pan.png|width=300px]] [[/images/tool_default.png|width=300px]]
 
 #### [[/images/tool_icon_hover.png|height=20px]] hover
 When active, you can hover over graphs and investigate the coordinates or other information of the point of interest.
@@ -218,7 +217,7 @@ Usually the default setting is good enough though.
 fig.add_tools(WheelZoomTool(speed=0.005))
 ```
 
-[[/images/tool_default.png]] [[/images/tool_howto_wheelzoom.png]]
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_wheelzoom.png|width=300px]]
 
 <a name="yzoom"></a>
 
@@ -226,9 +225,9 @@ fig.add_tools(WheelZoomTool(speed=0.005))
 (image) With this tool being active, you can zoom in and out the y-plane by clicking on the symbol. The x-range of the plot will still be fixed, only the y-range changes. <br>
 The same tool also exists for the x-plane.
 
-[[/images/tool_default.png]] [[/images/tool_howto_yzoomin.png]]
-                             [[/images/tool_howto_yzoomout.png]]
-<!-- [[/images/tool_default]] [[/images/tool_howto_yzooxmout]] -->
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_yzoomin.png|width=300px]]
+
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_yzoomout.png|width=300px]]
 
 
 #### [[/images/tool_icon_save.png]] svg save
@@ -245,7 +244,7 @@ fig.output_backend = "svg"
 
 **WARNING**: This currently does not work if the figure contains [Arrow](https://docs.bokeh.org/en/latest/docs/reference/models/annotations.html?#bokeh.models.annotations.Arrow) glyphs! In this case use the default canvas output, which provides images in png format.
 
-[[/images/tool_default.png]] [[/images/tool_howto_save.png]]
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_save.png|width=300px]]
 
 
 #### further tools
