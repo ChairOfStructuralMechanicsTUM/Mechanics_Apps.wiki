@@ -179,7 +179,7 @@ from bokeh.models.tools import PanTool, ResetTool, HoverTool, WheelZoomTool, Zoo
 
 
 #### [[/images/tool_icon_pan.png|height=20px]] pan
-(image)  Click on the image and move it around while holding the mouse button.
+Click on the image and move it around while holding the mouse button.
 
 
 By adding a dimensions tag, you can also set the pan tool to only pan in x- or y-direction.
@@ -222,7 +222,7 @@ fig.add_tools(WheelZoomTool(speed=0.005))
 <a name="yzoom"></a>
 
 #### [[/images/tool_icon_yzoomin.png|height=20px]] [[/images/tool_icon_yzoomout.png|height=20px]] yzoom_in / yzoom_out
-(image) With this tool being active, you can zoom in and out the y-plane by clicking on the symbol. The x-range of the plot will still be fixed, only the y-range changes. <br>
+With this tool being active, you can zoom in and out the y-plane by clicking on the symbol. The x-range of the plot will still be fixed, only the y-range changes. <br>
 The same tool also exists for the x-plane.
 
 [[/images/tool_default.png|width=300px]] [[/images/tool_howto_yzoomin.png|width=300px]]
@@ -230,8 +230,8 @@ The same tool also exists for the x-plane.
 [[/images/tool_default.png|width=300px]] [[/images/tool_howto_yzoomout.png|width=300px]]
 
 
-#### [[/images/tool_icon_save.png]] svg save
-(image) Clicking on this tool opens a download dialog. Figures with this tool provided will be saved as an image in svg format.
+#### [[/images/tool_icon_save.png|height=20px]] svg save
+Clicking on this tool opens a download dialog. Figures with this tool provided will be saved as an image in svg format.
 
 ```python
 fig = figure(title="test figure", tools="save", output_backend="svg")
@@ -244,7 +244,7 @@ fig.output_backend = "svg"
 
 **WARNING**: This currently does not work if the figure contains [Arrow](https://docs.bokeh.org/en/latest/docs/reference/models/annotations.html?#bokeh.models.annotations.Arrow) glyphs! In this case use the default canvas output, which provides images in png format.
 
-[[/images/tool_default.png|width=300px]] [[/images/tool_howto_save.png|width=300px]]
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_save_en.png|width=300px]]
 
 
 #### further tools
