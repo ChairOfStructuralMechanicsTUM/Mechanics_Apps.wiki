@@ -188,14 +188,14 @@ fig.add_tools(PanTool(dimensions="width"))  # x-direction
 fig.add_tools(PanTool(dimensions="height")) # y-direction
 ```
 
-[[/images/tool_default.png]] [[/images/tool_howto_pan.png]]
+[[/images/tool_default.png|width=200px]] [[/images/tool_howto_pan.png|width=200px]]
 
 two example images - different view
 
 #### [[/images/tool_icon_reset.png|height=20px]] reset
 Click on this symbol to reset the plot to its original position.
 
-[[/images/tool_howto_pan.png]] [[/images/tool_default.png]]
+[[/images/tool_howto_pan.png|width=250px]] [[/images/tool_default.png|width=250px]]
 
 #### [[/images/tool_icon_hover.png|height=20px]] hover
 When active, you can hover over graphs and investigate the coordinates or other information of the point of interest.
@@ -206,7 +206,7 @@ fig.add_tools(HoverTool(attachment="right")) # always display right to the point
 ```
 By default it is placed automatically such that it fits into the plot.
 
-[[/images/tool_default.png]] [[/images/tool_howto_hover.png]]
+[[/images/tool_default.png|width=300px]] [[/images/tool_howto_hover.png|width=300px]]
 
 #### [[/images/tool_icon_wheelzoom.png|height=20px]] wheelzoom
 With this tool being active, you can zoom in and out using the mouse wheel. Place the curser over the area you want to zoom. <br>
@@ -228,7 +228,7 @@ The same tool also exists for the x-plane.
 
 [[/images/tool_default.png]] [[/images/tool_howto_yzoomin.png]]
                              [[/images/tool_howto_yzoomout.png]]
-<!-- [[/images/tool_default]] [[/images/tool_howto_yzoomout]] -->
+<!-- [[/images/tool_default]] [[/images/tool_howto_yzooxmout]] -->
 
 
 #### [[/images/tool_icon_save.png]] svg save
