@@ -24,10 +24,24 @@ curdoc().remove_periodic_callback(callback_id)
 - call remove function using the callback ID instead of callback function foo
 
 
-<!-- ### max_label_width
-The attribute `max_label_width` was a costum attribute for `LatexLegend` to define the size.
-**TODO:** check code again, adjusting the size does not work well (only if > max size) -->
+### `legend` keyword
+old (deprecated in Bokeh 1.4.0):
+```python
+plot.line(x='x',y='y', source=cds, color='#333333', legend='label')
+```
 
+new:
+```python
+plot.line(x='x',y='y', source=cds, color='#333333', legend_label='label')
+```
+Use `legend_label`, `legend_field` or `legend_group` explicitly.
+
+### CoffeeScript
+old (deprecated in Bokeh 1.4.0):
+[CoffeScript](https://coffeescript.org/) code
+
+new:
+use JavaScript or Typescript
 
 
 

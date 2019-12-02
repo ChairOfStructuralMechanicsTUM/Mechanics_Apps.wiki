@@ -1,5 +1,10 @@
 This page lists the currently used versions of all software components needed for running the apps.
 
+Some apps may need additional Python packages. Their version is not as important in these cases, we recommend the current Anaconda standard installation.
+
+The versions listed below are the basic components of **all** apps and must therefore be followed.
+
+
 ---
 
 

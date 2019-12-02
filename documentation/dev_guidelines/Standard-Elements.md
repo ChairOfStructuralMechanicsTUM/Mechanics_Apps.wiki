@@ -1,7 +1,7 @@
-List of standard elements used in the Bokeh Apps
-link to code
--> maybe put them in new folder
+Here we present a list of elements used in most of the apps. <br>
+We distinguish between machanical elements that appear quite often and bokeh elements which are essential to build a decent app.
 
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
 
 - Mechanical elements
     - SDOF
@@ -31,20 +31,24 @@ its single elements can also be used seperately
 
 can be found in the template app
 
+add short description on what the classes are doing
+
 ## 2D coordinates
 could also be extended to 3D if necessary
 
 
 ## Mass
 size, color, ...
-
+blue defined in the template app
+TA_constants.py 
 
 
 ## Spring
+width can be adjusted
 
 
 ## Dashpot
-
+width can be adjusted
 
 
 # Vectors
@@ -78,12 +82,12 @@ with label / without label
 
 
 # Supports
-svg picture like in bending beam
+We use svg images to plot standardized supports.
 
-[[/images/auflager01.svg]]
+[[/images/slide_support.svg]]  &nbsp; &nbsp;
+[[/images/fixed_support.svg]]
 
-[[/images/auflager02.svg]]
-
+All standard images can be found in the [Template App].
 
 
 # Bokeh elements

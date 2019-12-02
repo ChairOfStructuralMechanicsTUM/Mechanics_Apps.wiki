@@ -13,9 +13,9 @@ Due to its **interactivity** and **flexibility** by adding custom functions, Bok
 
 For more information about Bokeh visit <https://bokeh.org/>.
 
-# Contact / other
+<!-- # Contact / other
 fill <br>
-[Test Name](https://www.bgu.tum.de/bm/mitarbeiterinnen/) &emsp; test.name@tum.de 
+[Test Name](https://www.bgu.tum.de/bm/mitarbeiterinnen/) &emsp; test.name@tum.de  -->
 
 
 <br><br><br>

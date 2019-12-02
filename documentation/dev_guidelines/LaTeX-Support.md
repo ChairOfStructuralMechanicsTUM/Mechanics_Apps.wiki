@@ -20,8 +20,8 @@ See also [Coding Style](Coding-Style) for further information regarding the code
 Jump to:
 - [LatexDiv](#latexdiv)
 - [LatexSlider](#latexslider)
-- [LatexLabel](#latexlabel)
-- [LatexLabelSet](#latexlabel)
+- [LatexLabel](#latexlabels)
+- [LatexLabelSet](#latexlabels)
 - [LatexLegend](#latexlegend)
 
 ---

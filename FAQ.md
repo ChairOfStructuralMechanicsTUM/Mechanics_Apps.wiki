@@ -15,10 +15,11 @@ If your question does not appear here, feel free to contact your supervisor.
 
 ### Warnings and Errors
 01. [How to load svg images?](#svgimage)
-<!-- 01. [Callback function already removed] -->
 01. [When trying to run my app I get a ModuleNotFoundError. What does it mean?](#modulenotfound)
 01. [VS Code keeps throwing warnings but the app runs as expected. Do I have to worry?](#vscodeproblems)
 01. [My app works, but does not show after refreshing the page. What is the problem?](#doesnotshowafterrefreshing)
+
+<!-- 01. [Callback function already removed] -->
 
 ---
 

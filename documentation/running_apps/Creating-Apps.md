@@ -35,7 +35,7 @@ In case you want to **hide models** like sliders or buttons, you will need a cus
 - /templates/styles.css
 
 
-You will also find the classes for building an **SDOF system** if needed. Please use the classes located in the Template App and not the classes defined in the SDOF app, since additional functionality is provided here.
+You will also find the classes for building an **SDOF system** if needed. Please use the classes located in the Template App and not the classes defined in the SDOF or other apps, since additional functionality is provided here.
 - TA_Coord.py
 - TA_Mass.py
 - TA_Spring.py

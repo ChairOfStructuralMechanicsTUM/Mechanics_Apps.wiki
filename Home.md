@@ -123,10 +123,9 @@ Welcome to the Mechanics Apps wiki!
 
 ** This wiki is currently under construction. **
 
-<!-- define variables for e.g. bokeh version such that it can be replaced in onyl one file -->
 
-
-**Table of Contents**
+<!-- **Table of Contents** -->
+## Table of Contents
 
 01. [Introduction](Introduction)
 
@@ -150,7 +149,9 @@ Welcome to the Mechanics Apps wiki!
 
 01. [FAQ](FAQ)
 
-<!-- 01. most used bokeh objects in the apps; after dev guidelines
-like sliders, buttons, callbacks, figures... -->
 
 
+## Contact
+
+https://www.bgu.tum.de/en/bm/members-of-staff/ <br>
+baumechanik.bgu@tum.de

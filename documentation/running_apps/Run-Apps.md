@@ -17,5 +17,9 @@ Of course you can also start a terminal in your editor if it is supported. Below
 
 [[/images/run_app_vs_terminal_cd.png]]
 
+---
+
+One can also run multiple apps at the same time in localhost using bokeh serve. As an example we call the SDOF, Bernoulli beam vibration, and tuned mass damper app. <br>
+`bokeh serve --show .\SDOF\ .\Bernoulli_beam_vibrations\ .\Tuned_mass_damper\`
 
 
