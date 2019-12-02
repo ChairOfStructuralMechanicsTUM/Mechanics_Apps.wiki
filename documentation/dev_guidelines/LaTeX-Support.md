@@ -4,7 +4,7 @@ In order to use decent looking mathematical formulas inside the apps, it is vita
 
 ---
 
-Import the costum LaTeX feature via 
+Import the custom LaTeX feature via 
 
 ```python
 # latex integration
@@ -106,7 +106,7 @@ Due to the LaTeX font the title of LatexSliders might need a greater width. So w
 
 The KaTeX package and supported functions can be found in the file `Mechanics_Apps/shared/latex_support.py`.
 There, Typescript files are loaded, which contain overriden versions of their corresponding Bokeh models. <br>
-It has to be noted that those costum files are only guaranteed to work with the versions defined [here](Current-Versions)!
+It has to be noted that those custom files are only guaranteed to work with the versions defined [here](Current-Versions)!
 <!-- Currently this package does **not** work for Bokeh versions `1.1.0` or higher.  -->
 
 

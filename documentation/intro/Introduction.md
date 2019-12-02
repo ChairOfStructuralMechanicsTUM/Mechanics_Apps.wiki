@@ -9,7 +9,7 @@ With the help of animations, adjusting variables and comparing their influences 
 
 # Why Bokeh?
 Bokeh is a fast growing **open source** package for Python, which provides an easy interface for highly interactive visualizations. <br>
-Due to its **interactivity** and **flexibility** by adding costum functions, Bokeh is well suited for the task in mind.
+Due to its **interactivity** and **flexibility** by adding custom functions, Bokeh is well suited for the task in mind.
 
 For more information about Bokeh visit <https://bokeh.org/>.
 

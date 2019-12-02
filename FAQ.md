@@ -33,7 +33,7 @@ We suggest to use Anaconda for this. See the [installation guide](Installation-G
 We always try to use the most recent Bokeh version available.
 However, depending on the packages used in the apps and changes made in Bokeh, some apps might not run correctly anymore due to conflicts. 
 Therefore, upgrading to newer versions also yields extra work to check every single app and guarantee its availability on the server. 
-Since Bokeh publishes new releases relatively fast and sometimes severe changes are made (especially in bokehjs which we use for our costum LaTeX functionalities) it may take some time until an upgrade is justifiable. <br>
+Since Bokeh publishes new releases relatively fast and sometimes severe changes are made (especially in bokehjs which we use for our custom LaTeX functionalities) it may take some time until an upgrade is justifiable. <br>
 To ensure that testing of new or extended apps takes as little time as possible and runs smoothly, every developer should install the versions defined in our [version overview file](Current-Versions).
 
 <!-- 
@@ -51,7 +51,7 @@ Further it might also be possible that you just mistyped the module name.
 
 ## VS Code keeps throwing warnings but the app runs as expected. Do I have to worry?
 No, if everything runs as expected, you should be fine. VS Code often throws warnings and errors because it can't find a path or the used highlighter plug-in is not able to grasp special code. <br>
-For example it could assume import errors when loading the costum LaTeX integration, assign errors when using `ColumnDataSources` or warn against the use of a double backslash `\\` which is needed in LaTeX strings.
+For example it could assume import errors when loading the custom LaTeX integration, assign errors when using `ColumnDataSources` or warn against the use of a double backslash `\\` which is needed in LaTeX strings.
 
 <a name="doesnotshowafterrefreshing"></a>
 

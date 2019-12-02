@@ -25,12 +25,12 @@ The basic files you will **always** need are
 
 To provide a **good overview and structure** of your code, these files are suggested on top of the basic files:
 - TA_constants.py
-- TA_costum_class.py
+- TA_custom_class.py
 
 If you need to include **images** into your app, build the folder
 - /static/images
 
-In case you want to **hide models** like sliders or buttons, you will need a costum css style file:
+In case you want to **hide models** like sliders or buttons, you will need a custom css style file:
 - /templates/index.html
 - /templates/styles.css
 
