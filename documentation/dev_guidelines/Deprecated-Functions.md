@@ -44,6 +44,28 @@ new:
 use JavaScript or Typescript
 
 
+### function `from_py_func`
+old (deprecated in Bokeh 1.1.0):
+```python
+def ticker_func(labels=index_obj):
+            return labels.data[str(tick*100)]
+fig.xaxis[0].formatter = FuncTickFormatter.from_py_func(ticker_func)
+```
+In the old version one could define a ticker function in Python. The function `from_py_func` automatically transferred it into JavaScript. <br>
+Unfortunately, this function will be removed in future versions.
+
+new:
+```python
+ticker_func_JS = """
+            var idx = tick*100;
+            return labels.data[idx.toString()]
+        """
+fig.xaxis[0].formatter = FuncTickFormatter(code=ticker_func_JS, args=dict(labels=index_obj))
+```
+Define the ticker function explicitly using JavaScript code. <br>
+You can define Python objects which should be used in the JavaScript code by mapping them in the `args` dictionary.
+
+
 
 ---
 
