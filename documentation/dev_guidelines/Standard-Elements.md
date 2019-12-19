@@ -39,7 +39,7 @@ By using the custom operations one saves duplicated code and scaling or translat
 
 As an example you can see the code for multiplying (i.e. scaling) coordinates:
 ```python
-    # define TA_Coord*num
+    # define AN_Coord*num
     def __mul__(self,a):
         return AN_Coord(self.x*a,self.y*a)
 ```
@@ -70,7 +70,7 @@ The following methods are available:
 - `draw(start, end)` used to update the plot where `start` and `end` are 2D coordinates of `AN_Coord` defining the start and end position of the spring
 
 
-Initialize the spring with `spring_obj = TA_Spring(start, end, x0, w, spring_constant, spacing)`, where `start` and `end` define the start and end position of the spring like in the draw method, `x0` defines the rest length of the spring, `w` is used to scale the width, the `spring_constant` sets the initial spring constant and `spacing` is used to steer the number of coils. The default value for the last is 1. Smaller values mean more coils.
+Initialize the spring with `spring_obj = AN_Spring(start, end, x0, w, spring_constant, spacing)`, where `start` and `end` define the start and end position of the spring like in the draw method, `x0` defines the rest length of the spring, `w` is used to scale the width, the `spring_constant` sets the initial spring constant and `spacing` is used to steer the number of coils. The default value for the last is 1. Smaller values mean more coils.
 
 ### Dashpot
 A similar structure is used for the dashpot class `AN_Dashpot`, which builds a damper.
@@ -81,7 +81,7 @@ The following methods are available:
 - `plot(fig, color, width)` plots the damper into the figure named `fig`, `color` changes the color and `width` defines the line width <br> It is enough to call `plot(fig)` for the default settings (recommended).  This method should only be called once for each object, update the plot using the `draw` method.
 - `draw(start, end)` used to update the plot where `start` and `end` are 2D coordinates of `AN_Coord` defining the start and end position of the dashpot
 
-Initialize the dashpot with `damper_obj = TA_Dashpot(start, end, w, damping_coeff)`, where `start` and `end` define the start and end position of the dashpot like in the draw method, `w` is used to scale the width, and the `damping_coeff` sets the initial damping coefficient.
+Initialize the dashpot with `damper_obj = AN_Dashpot(start, end, w, damping_coeff)`, where `start` and `end` define the start and end position of the dashpot like in the draw method, `w` is used to scale the width, and the `damping_coeff` sets the initial damping coefficient.
 
 
 ## Supports
@@ -201,7 +201,7 @@ A more detailed code with explanation can be found in the Dummy App.
 Basically no app without figures. These are the key elements for visualizations.
 
 Explicitly define height and width of a plot aswell as its ranges. Provide tools if necessary (see below). <br>
-It is possible to change the ranges in callback functions but usually the automatic sacling works well enough.
+It is possible to change the ranges in callback functions but usually the automatic scaling works well enough.
 However it is advised to choose the initial ranges in such a way that no adjustments have to be done during simulations.
 
 ```python
