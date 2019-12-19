@@ -30,7 +30,7 @@ To provide a **good overview and structure** of your code, these files are sugge
 If you need to include **images** into your app, build the folder
 - /static/images
 
-In case you want to **hide models** like sliders or buttons, you will need a custom css style file:
+In case you want to **style models** like sliders or buttons, you might need a custom css style file:
 - /templates/index.html
 - /templates/styles.css
 
@@ -49,7 +49,8 @@ However, unused variables, imports, or whatsoever don't belong in the final vers
 
 If you don't need some of the template files or folders, just delete them. At the latest when finalizing your app, delete unused files, imports, etc.
 
-Also make sure to use as few attributes as possible. For example you can omit the `css_classes` in the slider definition, when you don't need to hide it.
+Also make sure to use as few attributes as possible. For example you can omit the `css_classes` in the slider definition, when you don't need custom styles. <br>
+Additionally check the Bokeh references for attributes that fit your purpose before defining costum elements using CSS or JavaScript.
 
 
 #### main.py structure
