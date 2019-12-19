@@ -1,22 +1,20 @@
 Here we present a list of elements used in most of the apps. <br>
-We distinguish between machanical elements that appear quite often and bokeh elements which are essential to build a decent app.
+We distinguish between mechanical elements that appear quite often and bokeh elements which are essential to build a decent app.
 
 [Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
 
-- Mechanical elements
-    - SDOF
-        - 2D coords
-        - mass
-        - spring
-        - dashpot
-    - Supports
-    - Vectors
-- Bokeh elements
-    - slider
-    - buttons
-        - normal buttons
-        - play/pause buttons
-        - radio buttons
+- [Mechanical elements](#Mechanical-elements)
+    - [SDOF](#SDOF-structure)
+        - [2D coords](#2D-coordinates)
+        - [mass](#Mass)
+        - [spring](#Spring)
+        - [dashpot](#Dashpot)
+    - [Supports](#Supports)
+    - [Vectors](#Vectors)
+- [Bokeh elements](#Bokeh-elements)
+    - [slider](#slider)
+    - [buttons](#buttons)
+    - [play/pause buttons](#playpause)
     - [figure](#figures)
         - [pan](#pan)
         - [reset](#reset)
@@ -25,41 +23,93 @@ We distinguish between machanical elements that appear quite often and bokeh ele
         - [yzoom_in / yzoom_out](#yzoom)
         - [svg save](#svg-save)
 
-# SDOF structure
+# Mechanical elements
 
-its single elements can also be used seperately
+## SDOF structure
 
-can be found in the template app
+A complete SDOF structure consisting of a mass, spring and dashpot can be found in the [Template App]. <br>
+Its single elements can also be used separately.
 
-add short description on what the classes are doing
+In the following, a short description of the classes used is given. <br>
+`AN_...` stands for `App Name`, see [naming conventions](Coding-Style#namingconvenctions).
 
-## 2D coordinates
-could also be extended to 3D if necessary
+### 2D coordinates
+This class `AN_Coord` handles 2D coordinates. <br>
+By using the custom operations one saves duplicated code and scaling or translating 2D objects becomes easier.
 
+As an example you can see the code for multiplying (i.e. scaling) coordinates:
+```python
+    # define TA_Coord*num
+    def __mul__(self,a):
+        return AN_Coord(self.x*a,self.y*a)
+```
 
-## Mass
-size, color, ...
-blue defined in the template app
-TA_constants.py 
-
-
-## Spring
-width can be adjusted
-
-
-## Dashpot
-width can be adjusted
+This class could also be extended to 3D if necessary.
 
 
-# Vectors
+### Mass
+For the mass an abstract class `AN_DiscreteMass` is used. This class is not meant to be added directly into the apps but the classes
+`AN_RectangularMass` and `AN_CircularMass` are derived from it. Most likely you will use the ciruclar mass.
 
-- thickness
-- length
-- shape (e.g. type of head)
-- color
-- label 
+The following methods are available:
+- `changeMass(x)` changes the mass to value x
+- `getMass()` returns the value of the current mass
+- `moveTo(point)` moves the mass to a specific point in the coordinate system using the `AN_Coord` class.
+- `plot(fig, color, width)` plots the mass into the figure named `fig`, `color` changes the color and `width` defines the line width <br> It is enough to call `plot(fig)` for the default settings (recommended).
 
-e.g. from seesaw app?
+Initialize the mass with `mass_obj = AN_CircularMass(mass, x, y, w, h)`, where `mass` sets the initial mass value, `x` and `y` define the position of the mass (center) and `w` and `h` set the width and height of the mass object. Since the aspect ratio might not fit in some plots, sometimes width and height have to be slightly differnt to visually plot a circular mass.
+
+
+### Spring
+The spring class `AN_Spring` provides an easy way to print springs.
+
+The following methods are available:
+- `changeSpringConst(new_constant)` changes the spring constant to `new_constant`
+- `getSpringConstant()` returns the value of the current spring constant
+- `plot(fig, color, width)` plots the spring into the figure named `fig`, `color` changes the color and `width` defines the line width <br> It is enough to call `plot(fig)` for the default settings (recommended). This method should only be called once for each object, update the plot using the `draw` method.
+- `draw(start, end)` used to update the plot where `start` and `end` are 2D coordinates of `AN_Coord` defining the start and end position of the spring
+
+
+Initialize the spring with `spring_obj = TA_Spring(start, end, x0, w, spring_constant, spacing)`, where `start` and `end` define the start and end position of the spring like in the draw method, `x0` defines the rest length of the spring, `w` is used to scale the width, the `spring_constant` sets the initial spring constant and `spacing` is used to steer the number of coils. The default value for the last is 1. Smaller values mean more coils.
+
+### Dashpot
+A similar structure is used for the dashpot class `AN_Dashpot`, which builds a damper.
+
+The following methods are available:
+- `changeDamperCoeff(new_constant)` changes the damping coefficient to `new_constant`
+- `getDampingCoefficient()` returns the value of the current damping coefficient
+- `plot(fig, color, width)` plots the damper into the figure named `fig`, `color` changes the color and `width` defines the line width <br> It is enough to call `plot(fig)` for the default settings (recommended).  This method should only be called once for each object, update the plot using the `draw` method.
+- `draw(start, end)` used to update the plot where `start` and `end` are 2D coordinates of `AN_Coord` defining the start and end position of the dashpot
+
+Initialize the dashpot with `damper_obj = TA_Dashpot(start, end, w, damping_coeff)`, where `start` and `end` define the start and end position of the dashpot like in the draw method, `w` is used to scale the width, and the `damping_coeff` sets the initial damping coefficient.
+
+
+## Supports
+We use svg images to plot standardized supports.
+
+[[/images/slide_support.svg]]  &nbsp; &nbsp;
+[[/images/fixed_support.svg]]
+
+All standard images can be found in the [Template App].
+
+
+## Vectors
+
+For vectors make use of the `Arrow` models from Bokeh. <br>
+It is suggested to use the following settings:
+- color: official TUM orange (see [TUM colors](Coding-Style#colors) and its definitions in the [Template App])
+- shape: either use `OpenHead` or `Normalhead` for the arrow head
+The length, thickness, etc. of course depends on your application.
+
+```python
+cds_arrow = ColumnDataSource(data=dict(xS=[1], xE=[3], yS=[1], yE=[1]))
+# use either Normalheads or Openheads and orange color by default
+#arrow_glyph = Arrow(end=NormalHead(line_color=c_orange, fill_color=c_orange), x_start='xS', y_start='yS', x_end='xE', y_end='yE', line_color=c_orange, source=cds_arrow)
+arrow_glyph = Arrow(end=OpenHead(line_color=c_orange), x_start='xS', y_start='yS', x_end='xE', y_end='yE', line_color=c_orange, source=cds_arrow)
+figure_name.add_layout(arrow_glyph)
+```
+
+<!-- e.g. from seesaw app?
 
 ```python
 # data ({start, end, label} position)
@@ -75,27 +125,16 @@ F1_label_glyph=LatexLabelSet(x='xL', y='yL', text='name', text_font_size="15pt",
 # send to plot
 plot.add_layout(F1_arrow_glyph)
 plot.add_layout(F1_label_glyph)
-```
-
-## Force Vector
-with label / without label
-
-
-# Supports
-We use svg images to plot standardized supports.
-
-[[/images/slide_support.svg]]  &nbsp; &nbsp;
-[[/images/fixed_support.svg]]
-
-All standard images can be found in the [Template App].
+``` -->
 
 
 # Bokeh elements
 
 ## slider
+Sliders are very useful when it comes to user input for continuous changes like altering the length of some arrow.
 
 ```python
-def slider_cb_fun(attr,old,new):
+def slider_cb_fun(attr, old, new):
     # define functionality
     pass
 
@@ -105,6 +144,10 @@ example_slider.on_change('value',slider_cb_fun) # callback function
 ```
 
 ## buttons
+Buttons should be used for rare changes or starting and ending callbacks for animations. <br>
+Radio buttons are mostly used to change single parameters of a system or switching between different models. <br>
+Set the width explicitly to avoid weird stretching behaviors. <br>
+For the radio buttons the parameter `new` in the callback functions holds the position of the button which was pressed, counting from 0.
 
 ```python
 def button_cb_fun():
@@ -113,11 +156,21 @@ def button_cb_fun():
 
 example_button = Button(label="button", button_type="success", width=100)
 example_button.on_click(button_cb_fun)
+
+
+def radio_cb_fun(attr, old, new):
+    # define functionality
+    pass
+
+radio_button_group = RadioButtonGroup(labels=["setting 1", "setting 2", "setting 3"], active=0, width=300)
+radio_button_group.on_change('active', radio_cb_fun)
 ```
 
+<a name="playpause"></a>
 
 ## play/pause buttons
-useful for starting and pausing animations
+Since they are not to hard to code and appear in many apps, one can fuse a start/stop or play/pause button into only a single button widget. <br>
+This is useful for starting and pausing animations.
 
 
 ```python
@@ -139,23 +192,26 @@ def play_pause():
 play_pause_button = Button(label="Play", button_type="success", width=100)
 play_pause_button.on_click(play_pause) 
 ```
-If play is pressed, a periodic callback which calls pp_button_cb_fun() every 100 ms is created and the button label switches to pause. Disable bokeh objects like sliders or other buttons that should not be used while the simulation runs. <br>
-If pause is pressed, the callback is removed and the button label swtiches back to play. The disabled bokeh objects can be enabled again.
+If play is pressed, a periodic callback which calls `pp_button_cb_fun()` every 100 ms is created and the button label switches to pause. Disable bokeh objects like sliders or other buttons that should not be used while the simulation runs. <br>
+If pause is pressed, the callback is removed and the button label switches back to play. The disabled bokeh objects can be enabled again.
 
-more detailed explanation can be found in the Dummy App
+A more detailed code with explanation can be found in the Dummy App.
 
 ## figures
+Basically no app without figures. These are the key elements for visualizations.
+
+Explicitly define height and width of a plot aswell as its ranges. Provide tools if necessary (see below). <br>
+It is possible to change the ranges in callback functions but usually the automatic sacling works well enough.
+However it is advised to choose the initial ranges in such a way that no adjustments have to be done during simulations.
 
 ```python
 figure_name = figure(title="Example Figure", x_range=(-1,5), y_range=(-0.5,2.5), height=300, width=400, tools="")
 ```
 
-define standard range, size, tools?
-
 
 ### important tools
 Basic tools that appear in most of the apps are listed here. <br>
-One can include these tools in differnt coding styles.
+One can include these tools in different coding styles.
 The most common use here is 
 ```python
 from bokeh.plotting import figure

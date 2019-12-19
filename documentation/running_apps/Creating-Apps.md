@@ -35,7 +35,7 @@ In case you want to **style models** like sliders or buttons, you might need a c
 - /templates/styles.css
 
 
-You will also find the classes for building an **SDOF system** if needed. Please use the classes located in the Template App and not the classes defined in the SDOF or other apps, since additional functionality is provided here.
+You will also find the classes for building an **SDOF system** if needed. Please use the classes located in the [Template App] and not the classes defined in the SDOF or other apps, since additional functionality is provided here.
 - TA_Coord.py
 - TA_Mass.py
 - TA_Spring.py
