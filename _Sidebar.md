@@ -7,6 +7,7 @@
 
 [Create a new App](Creating-Apps) <br>
 [Run Apps](Run-Apps) <br>
+[Important Concepts](Important-Concepts) <br>
 
 [Current Versions](Current-Versions) <br>
 [Further Reading](Further-Information) <br> 

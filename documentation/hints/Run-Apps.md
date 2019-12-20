@@ -23,3 +23,7 @@ One can also run multiple apps at the same time in localhost using bokeh serve. 
 `bokeh serve --show .\SDOF\ .\Bernoulli_beam_vibrations\ .\Tuned_mass_damper\`
 
 
+
+<br><br><br>
+
+[Next page (Important Concepts)](Important-Concepts)

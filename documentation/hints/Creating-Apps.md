@@ -30,6 +30,9 @@ To provide a **good overview and structure** of your code, these files are sugge
 If you need to include **images** into your app, build the folder
 - /static/images
 
+For **multi language support** you can add a .json file into this static folder.
+- /static/strings.json
+
 In case you want to **style models** like sliders or buttons, you might need a custom css style file:
 - /templates/index.html
 - /templates/styles.css

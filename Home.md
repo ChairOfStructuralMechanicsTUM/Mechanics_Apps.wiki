@@ -139,9 +139,10 @@ Welcome to the Mechanics Apps wiki!
     01. [LaTeX Support](LaTeX-Support)
     01. [Deprecated Functions](Deprecated-Functions)
 
-01. [Creating an App](Creating-Apps)
-
-01. [Run an App](Run-Apps)
+01. [Helpful Hints](Hints-Home)
+    01. [Creating an App](Creating-Apps)
+    01. [Run an App](Run-Apps)
+    01. [Important Concepts](Important-Concepts)
 
 01. [Current Versions](Current-Versions)
 
