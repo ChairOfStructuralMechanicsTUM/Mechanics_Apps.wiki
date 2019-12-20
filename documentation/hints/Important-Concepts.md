@@ -14,20 +14,20 @@ Additionally it should provide a framework where you can try out different ideas
 
 
 ## ColumnDataSources and Pythons Caching System
-As already mentioned in the animation example of the [Dummy App], it is important to keep in mind why or how to use ColumnDataSources.
+As mentioned in the animation example of the [Dummy App], it is important to keep in mind why or how to use ColumnDataSources.
 
 ### Why ColumnDataSources?
 The difference to just writing the data needed into a standard Python dictionary is, that the `ColumnDataSource` object implements more functionalities that are especially important when presenting data in figures. Using the sources, new data updates the figures efficiently. <br>
 Usually you only have to plot any object only **once** in your code and let the ColumnDataSources update them for you. Otherwise, your animation will slow down drastically if you keep plotting objects directly using for example `figure.line(...)` in a callback function instead of just updating the line data in this callback function.
 
-BAD - do not use this!
+**BAD** - do not use this!
 ```python
 def callback_fun():
     x_end_new = ... # some calculations
     fig.line(x=[1,x_end_new], y=[1,1]) # update and new plot at the same time
 ```
 
-GOOD - use ColumnDataSources to efficiently update your plots!
+**GOOD** - use ColumnDataSources to efficiently update your plots!
 ```python
 cds_line = ColumnDataSource(data=dict(x=[1,5], y=[1,1]))
 
