@@ -1,7 +1,7 @@
 If you have to create your first completely new app, you will find some guidance in this section. <br>
 
 <!-- change template app link if merged to master -->
-[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Template_App
 
 ---
 

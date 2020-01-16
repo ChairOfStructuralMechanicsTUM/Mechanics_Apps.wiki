@@ -1,7 +1,8 @@
 Here we present a list of elements used in most of the apps. <br>
 We distinguish between mechanical elements that appear quite often and bokeh elements which are essential to build a decent app.
 
-[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Template_App
+[Dummy App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Dummy
 
 - [Mechanical elements](#Mechanical-elements)
     - [SDOF](#SDOF-structure)
@@ -35,7 +36,7 @@ In the following, a short description of the classes used is given. <br>
 
 ### 2D coordinates
 This class `AN_Coord` handles 2D coordinates. <br>
-By using the custom operations one saves duplicated code and scaling or translating 2D objects becomes easier.
+By using the custom operations one saves duplicated code, and scaling or translating 2D objects becomes easier.
 
 As an example you can see the code for multiplying (i.e. scaling) coordinates:
 ```python
@@ -49,7 +50,7 @@ This class could also be extended to 3D if necessary.
 
 ### Mass
 For the mass an abstract class `AN_DiscreteMass` is used. This class is not meant to be added directly into the apps but the classes
-`AN_RectangularMass` and `AN_CircularMass` are derived from it. Most likely you will use the ciruclar mass.
+`AN_RectangularMass` and `AN_CircularMass` are derived from it. Most likely you will use the circular mass.
 
 The following methods are available:
 - `changeMass(x)` changes the mass to value x
@@ -57,7 +58,7 @@ The following methods are available:
 - `moveTo(point)` moves the mass to a specific point in the coordinate system using the `AN_Coord` class.
 - `plot(fig, color, width)` plots the mass into the figure named `fig`, `color` changes the color and `width` defines the line width <br> It is enough to call `plot(fig)` for the default settings (recommended).
 
-Initialize the mass with `mass_obj = AN_CircularMass(mass, x, y, w, h)`, where `mass` sets the initial mass value, `x` and `y` define the position of the mass (center) and `w` and `h` set the width and height of the mass object. Since the aspect ratio might not fit in some plots, sometimes width and height have to be slightly differnt to visually plot a circular mass.
+Initialize the mass with `mass_obj = AN_CircularMass(mass, x, y, w, h)`, where `mass` sets the initial mass value, `x` and `y` define the position of the mass (center) and `w` and `h` set the width and height of the mass object. Since the aspect ratio might not fit in some plots, sometimes width and height have to be slightly different to visually plot a circular mass.
 
 
 ### Spring
@@ -70,7 +71,7 @@ The following methods are available:
 - `draw(start, end)` used to update the plot where `start` and `end` are 2D coordinates of `AN_Coord` defining the start and end position of the spring
 
 
-Initialize the spring with `spring_obj = AN_Spring(start, end, x0, w, spring_constant, spacing)`, where `start` and `end` define the start and end position of the spring like in the draw method, `x0` defines the rest length of the spring, `w` is used to scale the width, the `spring_constant` sets the initial spring constant and `spacing` is used to steer the number of coils. The default value for the last is 1. Smaller values mean more coils.
+Initialize the spring with `spring_obj = AN_Spring(start, end, x0, w, spring_constant, spacing)`, where `start` and `end` define the start and end position of the spring like in the draw method, `x0` defines the rest length of the spring, `w` is used to scale the width, the `spring_constant` sets the initial spring constant and `spacing` is used to steer the number of coils. The default value for the latter is 1. Smaller values mean more coils.
 
 ### Dashpot
 A similar structure is used for the dashpot class `AN_Dashpot`, which builds a damper.
@@ -195,7 +196,7 @@ play_pause_button.on_click(play_pause)
 If play is pressed, a periodic callback which calls `pp_button_cb_fun()` every 100 ms is created and the button label switches to pause. Disable bokeh objects like sliders or other buttons that should not be used while the simulation runs. <br>
 If pause is pressed, the callback is removed and the button label switches back to play. The disabled bokeh objects can be enabled again.
 
-A more detailed code with explanation can be found in the Dummy App.
+A more detailed code with explanation can be found in the [Dummy App].
 
 ## figures
 Basically no app without figures. These are the key elements for visualizations.

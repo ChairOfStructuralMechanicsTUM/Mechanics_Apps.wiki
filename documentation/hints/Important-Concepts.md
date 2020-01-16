@@ -1,5 +1,5 @@
-[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/Template_App_ME/Template_App
-[Dummy App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/dummy_app/Dummy
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Template_App
+[Dummy App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Dummy
 
 
 

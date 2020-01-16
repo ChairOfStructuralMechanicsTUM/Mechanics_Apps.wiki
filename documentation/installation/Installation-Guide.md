@@ -62,7 +62,7 @@ In case it does not show up in the list below, you might have to switch to `Not 
 
 [[/images/install_anaconda_bokeh.png]]
 
-Since we need a previous version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` an choose the [currently used Bokeh version](Current-Versions).
+Since we need a specific version of Bokeh, right click on the box on the left next to the Bokeh name, select `Mark for specific installation version` and choose the [currently used Bokeh version](Current-Versions).
 
 [[/images/install_anaconda_bokeh_version102.png|height=300px]]
 
