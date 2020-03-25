@@ -2,7 +2,15 @@ This page lists the currently used versions of all software components needed fo
 
 Some apps may need additional Python packages. Their version is not as important in these cases, we recommend the current Anaconda standard installation.
 
-The versions listed below are the basic components of **all** apps and must therefore be followed.
+The versions listed below are the basic components of **all** apps and must therefore be followed. To install a specific version of a package, please use the follwing command:
+```
+conda install <PACKAGE>=<VERSION>
+```
+
+Important: the proper version of `nodejs` is not available in conda's standard channels. To install use 
+```
+conda install -c conda-forge nodejs=<VERSION>
+``` 
 
 
 ---
