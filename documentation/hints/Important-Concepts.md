@@ -184,3 +184,4 @@ For
 ```python
 p2.add_glyph(support_src,ImageURL(url="sp3", x=-0.0105, y=0.0, w=0.025, h=2, anchor="center"))
 ```
+Firefox renders the picture with respect to w OR h, while Chrome renders the picture with respect to w AND h. The values of x and y might also affect the rendering. -> You should check if the output looks as desired in both Browsers.
