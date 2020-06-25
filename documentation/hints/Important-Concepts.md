@@ -177,3 +177,10 @@ curdoc().add_root(column(Spacer(height=50), column(f,s_arrows) )) # extra column
 ```
 
 See [issue #9522](https://github.com/bokeh/bokeh/issues/9436) on Bokeh's Github.
+
+### Chrome renders differently than Firefox
+
+For
+```python
+p2.add_glyph(support_src,ImageURL(url="sp3", x=-0.0105, y=0.0, w=0.025, h=2, anchor="center"))
+```
