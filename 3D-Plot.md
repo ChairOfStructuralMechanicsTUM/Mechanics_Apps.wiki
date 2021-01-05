@@ -55,7 +55,7 @@ In order to define custom axis labels, add the corresponding properties to `var 
 
 ### Custom Labels
 One can also have custom labels
-[[/images/customLabels.png]]
+[[/images/custom_labels.png]]
 
 
 ## AN_surface3d.ts
