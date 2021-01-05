@@ -1,7 +1,8 @@
+[Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Template_App
 In the following, we will present how to create 3D plots using Bokeh.
 
 ## Overwiew
-- [Custom Extension](#Custom-extension)
+- [AN_surface3d.py](#AN_surface3d.py)
 - [mass](#Mass)
 - [spring](#Spring)
 - [dashpot](#Dashpot)
@@ -19,62 +20,48 @@ In the following, we will present how to create 3D plots using Bokeh.
         - [yzoom_in / yzoom_out](#yzoom)
         - [svg save](#svg-save)
 
-## Custom Extension
 Since Bokeh does not fully support 3D plots, it is necessary to extend Bokeh by creating custom user extensions. In order to create 3D plots, we have to use the **Surface3d** custom model. For more details see: https://visjs.github.io/vis-graph3d/examples/graph3d/.
 
-### AN_surface3D.py
-```python
-from bokeh.core.properties import Instance, String
-from bokeh.models import ColumnDataSource, LayoutDOM
+From the [Template App] you can copy and paste the needed files:
+- AN_surface3d.py
+- AN_surface3d.ts
 
-# This defines some default options for the 3D plot 
-DEFAULTS = {
-    'width':          '600px',
-    'height':         '450px',
-    'style':          'surface',
-    'showPerspective': True,
-    'showGrid':        True,
-    'keepAspectRatio': False,
-    'verticalRatio':   0.5,
-    'cameraPosition':  {
-        'horizontal': -0.8,
-        'vertical':    0.4,
-        'distance':    2.55,
-    }
+## Plot Options
+The options of the plot can be defined in AN_surface3d.ts.
+### Default Options
+```typescript
+var OPTIONS = {
+  width: '600px',
+  height: '450px',
+  style: 'surface',
+  showPerspective: true,
+  showGrid: true,
+  keepAspectRatio: false,
+  verticalRatio: 0.5,
+  cameraPosition: {
+    horizontal: -0.8,
+    vertical: 0.4,
+    distance: 2.4,
+  }
 }
-
-class AN_Surface3d(LayoutDOM):
-
-    __implementation__ = "AN_surface3d.ts"
-
-    data_source = Instance(ColumnDataSource)
-
-    x = String
-
-    y = String
-
-    z = String
+```
+### Custom Axis Labels
+In order to define custom axis labels, add the corresponding properties to `var OPTIONS = {}`. For example:
+```typescript
+  xLabel: 'Beam Length [m]',
+  yLabel: 'Excitation Frequency Ratio',
+  zLabel: 'Normalized Deflection⋅r²'
 ```
 
-### AN_surface3D.ts
+### Custom Labels
+One can also have custom labels
+[[/images/customLabels.png]]
+
+
+## AN_surface3d.ts
+### Overwrite Default Options
+If 
 ```typescript
-import {LayoutDOM, LayoutDOMView} from "models/layouts/layout_dom"
-import {ColumnDataSource} from "models/sources/column_data_source"
-import {LayoutItem} from "core/layout"
-import * as p from "core/properties"
-
-declare namespace vis {
-  class Graph3d {
-    constructor(el: HTMLElement, data: object, OPTIONS: object)
-    setData(data: vis.DataSet): void
-  }
-
-  class DataSet {
-    add(data: unknown): void
-  }
-}
-
-// These options overwrite the default options set in AN_surface3D.py
 var OPTIONS = {
   width: '600px',
   height: '450px',
@@ -171,4 +158,26 @@ export class AN_Surface3d extends LayoutDOM {
     })
   }
 }
+```
+
+## main.py
+In order to use the custom extension, you have to import the class in your main.py:
+```python
+from AN_surface3d import AN_Surface3d
+```
+Now you can define the 3D plot:
+```python
+plot_3D_source = ColumnDataSource(data=dict(x=[], y=[], z=[]))
+
+x = np.arange(0, 300, 10)
+y = np.arange(0, 300, 10)
+xx, yy = np.meshgrid(x, y)
+xx = xx.ravel()
+yy = yy.ravel()
+
+value = np.sin(xx / 50) * np.cos(yy / 50) * 50 + 50
+
+plot_3D_source.data=dict(x=xx, y=yy, z=value)
+
+surface = AN_Surface3d(x="x", y="y", z="z", data_source=plot_3D_source)
 ```
