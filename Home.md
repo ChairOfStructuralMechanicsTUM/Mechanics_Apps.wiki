@@ -122,7 +122,7 @@ WIKIDOC PDFONLY -->
 Welcome to the Mechanics Apps wiki!
 
 <!-- ** This wiki is currently under construction. ** -->
-
+This wiki is currently under construction.
 
 <!-- **Table of Contents** -->
 ## Table of Contents
@@ -138,6 +138,7 @@ Welcome to the Mechanics Apps wiki!
     01. [Standard Elements](Standard-Elements)
     01. [LaTeX Support](LaTeX-Support)
     01. [Deprecated Functions](Deprecated-Functions)
+    01. [3D Plots](3D-Plots)
 
 01. [Helpful Hints](Hints-Home)
     01. [Creating an App](Creating-Apps)
