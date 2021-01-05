@@ -138,7 +138,7 @@ This wiki is currently under construction.
     01. [Standard Elements](Standard-Elements)
     01. [LaTeX Support](LaTeX-Support)
     01. [Deprecated Functions](Deprecated-Functions)
-    01. [3D Plots](3D-Plots)
+    01. [3D Plot](3D-Plot)
 
 01. [Helpful Hints](Hints-Home)
     01. [Creating an App](Creating-Apps)
