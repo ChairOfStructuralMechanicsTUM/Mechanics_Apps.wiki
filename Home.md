@@ -122,7 +122,6 @@ WIKIDOC PDFONLY -->
 Welcome to the Mechanics Apps wiki!
 
 <!-- ** This wiki is currently under construction. ** -->
-This wiki is currently under construction.
 
 <!-- **Table of Contents** -->
 ## Table of Contents
