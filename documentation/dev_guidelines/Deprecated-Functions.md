@@ -125,3 +125,6 @@ new
 print("Hello World!")
 ```
 
+<br><br><br>
+
+[Next page (3D Plot)](3D-plot)
