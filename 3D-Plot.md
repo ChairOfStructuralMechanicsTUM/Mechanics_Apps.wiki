@@ -1,34 +1,29 @@
 [Template App]: https://github.com/ChairOfStructuralMechanicsTUM/Mechanics_Apps/tree/master/Template_App
-In the following, we will present how to create 3D plots using Bokeh.
+In the following, we will present how you can create 3D plots using Bokeh.
 
-## Overwiew
-- [AN_surface3d.py](#AN_surface3d.py)
-- [mass](#Mass)
-- [spring](#Spring)
-- [dashpot](#Dashpot)
-    - [Supports](#Supports)
-    - [Vectors](#Vectors)
-- [Bokeh elements](#Bokeh-elements)
-    - [slider](#slider)
-    - [buttons](#buttons)
-    - [play/pause buttons](#playpause)
-    - [figure](#figures)
-        - [pan](#pan)
-        - [reset](#reset)
-        - [hover](#hover)
-        - [wheelzoom](#wheelzoom)
-        - [yzoom_in / yzoom_out](#yzoom)
-        - [svg save](#svg-save)
-
-Since Bokeh does not fully support 3D plots, it is necessary to extend Bokeh by creating custom user extensions. In order to create 3D plots, we have to use the **Surface3d** custom model. For more details see: https://visjs.github.io/vis-graph3d/examples/graph3d/.
+Since Bokeh does not fully support 3D plots, it is necessary to extend Bokeh by creating custom user extensions. In order to create 3D plots, we have to use the **Surface3d** custom model. For more examples see: https://visjs.github.io/vis-graph3d/examples/graph3d/.  
 
 From the [Template App] you can copy and paste the needed files:
 - AN_surface3d.py
 - AN_surface3d.ts
 
-## Plot Options
-The options of the plot can be defined in AN_surface3d.ts.
-### Default Options
+## Overwiew
+- [Options](#Options)
+    - [Some Basic Options](#Some-basic-options)
+    - [Custom Axis Labels](#Custom-Axis-Labels)
+    - [Custom Value Labels](#Custom-value-labels)
+    - [Fixed Axes](#Fixed-axes)
+- [Structure of the Code](#Structure-of-the-code)
+- [Create 3D Plot in main](#Create-3D-plot-in-main)
+
+## Options
+Options can be used to customize the graph and can be defined in AN_surface3d.ts:
+```typescript
+var OPTIONS = {}
+```
+For a detailed description of all options, see https://visjs.github.io/vis-graph3d/docs/graph3d/. In the following, we will give a short overview over the most important ones.
+
+### Some Basic Options
 ```typescript
 var OPTIONS = {
   width: '600px',
@@ -45,6 +40,7 @@ var OPTIONS = {
   }
 }
 ```
+
 ### Custom Axis Labels
 In order to define custom axis labels, add the corresponding properties to `var OPTIONS = {}`. For example:
 ```typescript
@@ -53,58 +49,42 @@ In order to define custom axis labels, add the corresponding properties to `var 
   zLabel: 'Normalized Deflection⋅r²'
 ```
 
-### Custom Labels
-One can also have custom labels
-[[/images/custom_labels.png]]
-
-
-## AN_surface3d.ts
-### Overwrite Default Options
-If 
+### Custom Value Labels
+One can also define custom value labels:
 ```typescript
-var OPTIONS = {
-  width: '600px',
-  height: '450px',
-  style: 'surface',
-  showPerspective: true,
-  showGrid: true,
-  keepAspectRatio: false,
-  verticalRatio: 0.5,
-  cameraPosition: {
-    horizontal: -0.8,
-    vertical: 0.4,
-    distance: 2.4,
+  xValueLabel: function(value: number) {
+    return value / 5 + 'L'
   }
-}
+```
+[[/images/custom_labels.png|width=500px]]
 
-export class Surface3dView extends LayoutDOMView {
-  model: AN_Surface3d
+### Fixed Axes
+By default, the axes are set to the maximum or minimum value in the data set. You can also set the limits by adding the following code:
+```typescript
+  zMax: 0.1,
+  zMin: -0.1,
+```
 
-  private _graph: vis.Graph3d
+## Structure of the Code
+This section is supposed to help you to get a better understanding of how AN_surface3d.ts is structured.
 
-  initialize(): void {
-    super.initialize()
-
-    const url = "https://cdnjs.cloudflare.com/ajax/libs/vis/4.16.1/vis.min.js"
-    const script = document.createElement("script")
-    script.onload = () => this._init()
-    script.async = false
-    script.src = url
-    document.head.appendChild(script)
-  }
-
-  private _init(): void {
+Create a new graph with the given data and the defined options:
+```typescript
     this._graph = new vis.Graph3d(this.el, this.get_data(), OPTIONS)
-
+```
+Set a listener that updates the graph whenever the data changes:
+```typescript
     this.connect(this.model.data_source.change, () => {
       this._graph.setData(this.get_data())
     })
   }
-  
+```
+This function is called, whenever the data has a change. It reads the data from the Bokeh data source and adapts it to the DataSet format:
+```typescript
   get_data(): vis.DataSet {
     const data = new vis.DataSet()
     const source = this.model.data_source
-    for (let i = 0; i < source.get_length()!-2; i++) {
+    for (let i = 0; i < source.get_length()!; i++) {
       data.add({
         x: source.data[this.model.x][i],
         y: source.data[this.model.y][i],
@@ -113,54 +93,13 @@ export class Surface3dView extends LayoutDOMView {
     }
     return data
   }
-
-  get child_models(): LayoutDOM[] {
-    return []
-  }
-
-  _update_layout(): void {
-    this.layout = new LayoutItem()
-    this.layout.set_sizing(this.box_sizing())
-  }
-}
-
-export namespace AN_Surface3d {
-  export type Attrs = p.AttrsOf<Props>
-
-  export type Props = LayoutDOM.Props & {
-    x: p.Property<string>
-    y: p.Property<string>
-    z: p.Property<string>
-    data_source: p.Property<ColumnDataSource>
-  }
-}
-
-export interface AN_Surface3d extends AN_Surface3d.Attrs {}
-
-export class AN_Surface3d extends LayoutDOM {
-  properties: AN_Surface3d.Props
-  __view_type__: Surface3dView
-
-  constructor(attrs?: Partial<AN_Surface3d.Attrs>) {
-    super(attrs)
-  }
-
-  static __name__ = "AN_Surface3d"
-
-  static init_AN_Surface3d() {
-    this.prototype.default_view = Surface3dView
-
-    this.define<AN_Surface3d.Props>({
-      x:            [ p.String   ],
-      y:            [ p.String   ],
-      z:            [ p.String   ],
-      data_source:  [ p.Instance ],
-    })
-  }
-}
 ```
 
-## main.py
+
+
+
+
+## Create 3D Plot in main
 In order to use the custom extension, you have to import the class in your main.py:
 ```python
 from AN_surface3d import AN_Surface3d
