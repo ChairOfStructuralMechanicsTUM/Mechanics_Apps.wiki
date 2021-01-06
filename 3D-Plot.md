@@ -77,7 +77,6 @@ Set a listener that updates the graph whenever the data changes:
     this.connect(this.model.data_source.change, () => {
       this._graph.setData(this.get_data())
     })
-  }
 ```
 This function is called, whenever the data has a change. It reads the data from the Bokeh data source and adapts it to the DataSet format:
 ```typescript
