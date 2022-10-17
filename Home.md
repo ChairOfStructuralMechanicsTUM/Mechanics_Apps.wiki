@@ -154,5 +154,5 @@ Welcome to the Mechanics Apps wiki!
 
 ## Contact
 
-https://www.bgu.tum.de/en/bm/members-of-staff/ <br>
-baumechanik.bgu@tum.de
+https://www.cee.ed.tum.de/en/bm/members-of-staff/ <br>
+baumechanik.bm@ed.tum.de
