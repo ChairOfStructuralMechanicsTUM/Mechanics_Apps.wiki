@@ -23,3 +23,5 @@ conda install -c conda-forge nodejs=<VERSION>
 
 ## Python version: 3.7
 
+## Jinja2
+Sometimes there's a problem with Jinja2, installing it to version 3.0.3 might help 
